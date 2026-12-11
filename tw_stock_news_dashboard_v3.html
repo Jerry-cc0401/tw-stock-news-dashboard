@@ -113,7 +113,7 @@ pre{white-space:pre-wrap;background:#101828;color:#fff;border-radius:14px;paddin
 
 <script>
 const REPORT = {
-  "generated_at": "2026-12-10 22:04",
+  "generated_at": "2026-12-11 22:40",
   "title": "台股題材新聞儀表板 v3",
   "settings": {
     "timezone": "Asia/Taipei",
@@ -170,9 +170,9 @@ const REPORT = {
   "market_bias": {
     "label": "震盪輪動",
     "reason": "正負訊號接近，盤面可能以族群輪動為主，不適合無差別追高。",
-    "positive_signals": 6,
-    "negative_signals": 0,
-    "average_topic_heat": 53
+    "positive_signals": 8,
+    "negative_signals": 1,
+    "average_topic_heat": 57
   },
   "strategy": {
     "action": "震盪輪動，挑族群不挑全部",
@@ -184,14 +184,14 @@ const REPORT = {
         "view": "記憶體 今日新聞熱度高且偏正向，可列為盤前第一層觀察；但若開高急拉，要避免追在情緒高點。"
       },
       {
-        "name": "散熱",
-        "heat_score": 71,
-        "view": "散熱 題材熱度偏高，適合觀察是否有族群同步與量價延續，不宜只看單一個股急拉。"
+        "name": "PCB／CCL",
+        "heat_score": 83,
+        "view": "PCB／CCL 今日新聞熱度高且偏正向，可列為盤前第一層觀察；但若開高急拉，要避免追在情緒高點。"
       },
       {
-        "name": "PCB／CCL",
-        "heat_score": 68,
-        "view": "PCB／CCL 題材熱度偏高，適合觀察是否有族群同步與量價延續，不宜只看單一個股急拉。"
+        "name": "被動元件",
+        "heat_score": 61,
+        "view": "被動元件 有題材但不是最強主線，適合等資金輪動或出現明確營收／法說訊號。"
       }
     ],
     "risk_topics": []
@@ -201,6 +201,28 @@ const REPORT = {
     "view": "台指期夜盤、8:30 試撮、台幣匯率、即時股價與成交量請以期交所、央行、證交所與券商 App 交叉確認。"
   },
   "focus": [
+    {
+      "title": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KaEpYUkptNDNlSTlpTmFBbkJ4NzUwZEQ2ZlN1VzlmMVRXU2xKTEdfUlhrU18td2QtQmd5UGs4d3lERy1rMGt6N3NBbFpCUC1BXzQ2NzZzUVp6UdIBX0FVX3lxTE5DWnRjNklTU2V4OUtCX1gxTmQ1QWl2MmJJeENtQV9LQ2Y1eU5Pbm9lWXlYb2FYX2tjSlVPdFU0VU9ycWZqY0JxaHY1cTViZUVrdmJsbDNvSlhiV3dXb2Mw?oc=5",
+      "source": "經濟日報",
+      "published": "2026-12-10T11:00:00+08:00",
+      "description": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 經濟日報",
+      "event": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 - 經濟日報",
+      "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。 關聯標的：2327 國巨。",
+      "topic_id": "passive",
+      "topic_name": "被動元件",
+      "source_grade": "B_主流財經",
+      "relevance_score": 16,
+      "positive_count": 2,
+      "negative_count": 0,
+      "risk_flags": [],
+      "stocks": [
+        "2327"
+      ],
+      "matched_topics": [
+        "被動元件"
+      ]
+    },
     {
       "title": "美光解禁350億美元回購！股價狂飆11％ 華邦電、南亞科、力積電、旺宏記憶體四雄跌深反攻- 證券 - 工商時報",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mMVo2V0lmWU1MNmpxRldHOXFMT1doNlVHWUhER0VhZVR5dldGajNZUkJsZ2h6NGlCd2lZcFNUQlZUejRNTXpZNEFxdHg2RGxQTlA5UmxLbnFGWFRKZDEw?oc=5",
@@ -245,10 +267,30 @@ const REPORT = {
       ]
     },
     {
+      "title": "記憶體族群吹響反攻號角！南亞科、群聯領軍 內外資同步看多 目標價最高喊到「這價位」 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90aVJjNkZJRnJlZFVDQ1B6RlNlTHM2aGNIdTVTcTZuTm5Ma0FSNkYzTHV1anFCcjRDV1EzMS0xa3UzTTQzS0pMVlJlYlF2VXhGTTJVMnVDYU5FeGtWenVJ?oc=5",
+      "source": "工商時報",
+      "published": "2026-12-11T03:00:00+08:00",
+      "description": "記憶體族群吹響反攻號角！南亞科、群聯領軍 內外資同步看多 目標價最高喊到「這價位」 工商時報",
+      "event": "記憶體族群吹響反攻號角！南亞科、群聯領軍 內外資同步看多 目標價最高喊到「這價位」 - 工商時報",
+      "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
+      "topic_id": "memory",
+      "topic_name": "記憶體",
+      "source_grade": "B_主流財經",
+      "relevance_score": 7,
+      "positive_count": 0,
+      "negative_count": 0,
+      "risk_flags": [],
+      "stocks": [],
+      "matched_topics": [
+        "記憶體"
+      ]
+    },
+    {
       "title": "MLCC 太缺！ 台製造商漲價逾九成 急單恐須開出數倍價格才可能有貨 - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sVDR5Uy11VC13WGhpRGhyRzNnYXN0cWNnXzh2STZwZjRxRmRTbm9mTER1bkg1UVA4bWNvZ0FCN2wzTUdEcGJaS3ZiQnlnWXFFTmNqY3ZGRnZfZ9IBX0FVX3lxTE5wektHZFFkUXphTndtMVJFbUJobWVXSUUzX2ZpbHJneEVrYnFBdlFYNWEtMEhfbHg2UmNjUVhNR0VIeHlPdDhiX0hfM1Q1U3cyTHV2TWJXSDgwSXN5d2lz?oc=5",
       "source": "經濟日報",
-      "published": "2026-12-09T16:00:00+08:00",
+      "published": "2026-12-10T16:00:00+08:00",
       "description": "MLCC 太缺！ 台製造商漲價逾九成 急單恐須開出數倍價格才可能有貨 經濟日報",
       "event": "MLCC 太缺！ 台製造商漲價逾九成 急單恐須開出數倍價格才可能有貨 - 經濟日報",
       "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。",
@@ -265,10 +307,90 @@ const REPORT = {
       ]
     },
     {
+      "title": "兩樁整併將撼動金控資產排名！玉山金進前五 「新國票」脫末座了？ - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjX1pFOXd6cmplQTQ2VHFlOFpzdHRZUjRwUU9sam9ybzhlUU9lZEtmQ0tnRm1CcEtkU09mUVlGblFyUndpZVF1X2JQLVVKVmRRLTdEV09tM3c4QdIBX0FVX3lxTFAyZHEtdGVGUU1aZEFNekFQaU1ZTng3VGppdk1LV2NJZ2U0eVdrQ1lKWlRmeEZhY01ZXzR6RWttdURzaUtiR3ZIVFlvS3dxNUN4a0JyakRFckVGRzdxTWo4?oc=5",
+      "source": "經濟日報",
+      "published": "2026-12-10T16:00:00+08:00",
+      "description": "兩樁整併將撼動金控資產排名！玉山金進前五 「新國票」脫末座了？ 經濟日報",
+      "event": "兩樁整併將撼動金控資產排名！玉山金進前五 「新國票」脫末座了？ - 經濟日報",
+      "view": "金融通常是防守與撐盤角色，電子股震盪時才更容易被資金短線關注。",
+      "topic_id": "finance",
+      "topic_name": "金融",
+      "source_grade": "B_主流財經",
+      "relevance_score": 4,
+      "positive_count": 0,
+      "negative_count": 0,
+      "risk_flags": [],
+      "stocks": [],
+      "matched_topics": [
+        "金融"
+      ]
+    },
+    {
+      "title": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xaVdGTXFnVjloQjlvU2FQM2ZLRUYtVTRtS2FhajhuS09rZ3lmcXFYY3gzLXFOY21CVXRyd0h2ZENTMWlVUW53Z3pqYmp5LVk?oc=5",
+      "source": "鉅亨網",
+      "published": "2026-12-11T18:58:48+08:00",
+      "description": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元 鉅亨網",
+      "event": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元 - 鉅亨網",
+      "view": "生技偏個股題材，需確認藥證、授權、臨床或營收事件是否有延續性。",
+      "topic_id": "biotech",
+      "topic_name": "生技",
+      "source_grade": "B_主流財經",
+      "relevance_score": 2,
+      "positive_count": 0,
+      "negative_count": 0,
+      "risk_flags": [],
+      "stocks": [],
+      "matched_topics": [
+        "生技"
+      ]
+    },
+    {
+      "title": "《DJ在線》三星併美冷卻系統廠，凸顯AI散熱地位- 新聞 - MoneyDJ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDh4b1FkbmFBSzNxeGwzcWN5WmRhRy01cXJZR0hLNXQzMkE0MERTRmNyTjZXOTdNM3JFdFFpNk5xR0tobU14T2dYS2ZWTjFhM1VQQzRaZVR0dTQ2ZFZIWWlDaWNQVTRJRTF0UHJwVWlWaUFLTEhiUjRUUTZ6a1FTX0lEN3ZkNHR4cGZ1OW9rMVU4QQ?oc=5",
+      "source": "MoneyDJ",
+      "published": "2026-12-11T09:52:00+08:00",
+      "description": "《DJ在線》三星併美冷卻系統廠，凸顯AI散熱地位- 新聞 MoneyDJ",
+      "event": "《DJ在線》三星併美冷卻系統廠，凸顯AI散熱地位- 新聞 - MoneyDJ",
+      "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。",
+      "topic_id": "thermal",
+      "topic_name": "散熱",
+      "source_grade": "B_主流財經",
+      "relevance_score": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "risk_flags": [],
+      "stocks": [],
+      "matched_topics": [
+        "散熱"
+      ]
+    },
+    {
+      "title": "13家金控9月獲利 本周全揭露 市場關注展望與股利政策 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0M0lJYzU5ZUlkMm1tQTNVWFQ1UXJSOFV6VWpac3RjeGxmSnBOSHE0RUl1cEVieHdXVF9KOEh0WXZEcl9oWHg1ZHVIRkV4ZENJRC1wVEEyMHcyZ9IBX0FVX3lxTFBoTW5TLXBESnpRSzRXRG5jQ1BxWXRNbm9zcUVveTJ1RjJaNmo3eDVTV2FjbmZGc0VFdUoyc1pPWURrWUNsZGJTb1NOaThSLUo5VDV2cFVIeHhXaktYQkVV?oc=5",
+      "source": "經濟日報",
+      "published": "2026-12-10T16:00:00+08:00",
+      "description": "13家金控9月獲利 本周全揭露 市場關注展望與股利政策 經濟日報",
+      "event": "13家金控9月獲利 本周全揭露 市場關注展望與股利政策 - 經濟日報",
+      "view": "金融通常是防守與撐盤角色，電子股震盪時才更容易被資金短線關注。",
+      "topic_id": "finance",
+      "topic_name": "金融",
+      "source_grade": "B_主流財經",
+      "relevance_score": 1,
+      "positive_count": 0,
+      "negative_count": 0,
+      "risk_flags": [],
+      "stocks": [],
+      "matched_topics": [
+        "金融"
+      ]
+    },
+    {
       "title": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 - 經濟日報",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQUlViSHpPeDVlY29yaHFNNE5NcVlUQnE3ZThTcXRGNHgxYTVPOVVTRDlaTDV6Zml5WEwxVHNSeGFDcnVHUHhRSW15SzNpU0dYVDU3dThWNEVCbkZI?oc=5",
       "source": "經濟日報",
-      "published": "2026-12-09T16:00:00+08:00",
+      "published": "2026-12-10T16:00:00+08:00",
       "description": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 經濟日報",
       "event": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 - 經濟日報",
       "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。",
@@ -282,128 +404,6 @@ const REPORT = {
       "stocks": [],
       "matched_topics": [
         "PCB／CCL"
-      ]
-    },
-    {
-      "title": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 - 永豐金證券",
-      "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPajVBOWh3OUNFb1BkQlFEaXVhdHhGdnBVc3dBeE1BNEZsRGNpSzh0NHJaOXNMNFR4SVQ4V0t3d0RWTS1kVFN5NjcwSUtKUk1ka09XazdFQVV3UGNXX1oyR0ZkaUIwU2NRamxmSzBSQVlqWjB6QkttZzRkdUtadHVscWpBc1g2S1JlOUhZTmxhREZPNF9PUHF6VUZQNWZ4V0EwTHgtLW53QU80TDN1SFVSa0ItWU5YODNSMFB5QTdES2dQcDlIcnZKaHpqNTlnSjJtQXIxOGoxallhbmF6a2JEekRGbzFtWjlYcHkwYkRscEhwQlZHNGlHUUlVRWJ3a2VXVzhMcy0wWldjS3B0SmVTSE9DTjFtSVJFZ2VYenQwc3htemVmT1J0YlEyTUlwR0xMWjFaN2pvOFBUTlJPdHBTUzJ6bkszWl9hN05lenJkYldoLWotZnV2dFNHRGVsekdPbDNqbDNxZUZwZHhJRkVMSWZNLW9HTjQwMGF1OUpKN29qZHVESW9yT1Z1dWo1dWpZWnJBeW9WR2pQbVI3dVUxTnZSSDBldmNEam0yaS1BM3E5MVNFUFJDbE0xOVlhRzhzcFJvRkRhS1p2eDNER28yWF9YeG5Qcm4yR21UM1FEVzVULUtDeUR5cDd3RXVnTFJiRVI3NmdNY25OWG9PTG1Nc3Izdm1ZbWFGWUkyTnJYVEczRnVXYzZzeldqRUsweERSZFZzQm9qeHlzN0xOT3dDTGVzTWQ1OW9m?oc=5",
-      "source": "永豐金證券",
-      "published": "2026-12-09T16:32:31+08:00",
-      "description": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 永豐金證券",
-      "event": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 - 永豐金證券",
-      "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。 關聯標的：3044 健鼎。",
-      "topic_id": "pcb_ccl",
-      "topic_name": "PCB／CCL",
-      "source_grade": "C_參考",
-      "relevance_score": 16,
-      "positive_count": 0,
-      "negative_count": 0,
-      "risk_flags": [],
-      "stocks": [
-        "3044"
-      ],
-      "matched_topics": [
-        "PCB／CCL"
-      ]
-    },
-    {
-      "title": "記憶體漲價神話鬆動！南亞科、華邦電營收創高 NAND卻先吹寒風 - 聚財網",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvQ3JQd3BuR0FFVWZPVTA0QU9sc0Y2VzN6aUFZTlNlNXlUUkg2TmdTeFYzLXdlZnA4LUtOZmJoZ0kwUHQtYUJyZGlHODA?oc=5",
-      "source": "聚財網",
-      "published": "2026-12-10T17:21:46+08:00",
-      "description": "記憶體漲價神話鬆動！南亞科、華邦電營收創高 NAND卻先吹寒風 聚財網",
-      "event": "記憶體漲價神話鬆動！南亞科、華邦電營收創高 NAND卻先吹寒風 - 聚財網",
-      "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-      "topic_id": "memory",
-      "topic_name": "記憶體",
-      "source_grade": "C_參考",
-      "relevance_score": 15,
-      "positive_count": 3,
-      "negative_count": 0,
-      "risk_flags": [],
-      "stocks": [],
-      "matched_topics": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "記憶體漲價紅利退潮？南亞科、華邦電營收續創高4檔卻已月減、最慘近15％ 法人僅1檔喊「買進」 - 上市櫃 - 旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yQTlObFF3TXF2bXRBeHpUYVh5RE9zQ3IxbElFREcwRXhqdlZFTnB6OV9jQkNXaEFKTERVRlhDRGUxSFRKVXI5NG1TMmg3MEx4RGZjU0l4ajZMSXBidjlkbzRveTJVWVRjeEE?oc=5",
-      "source": "旺得富理財網",
-      "published": "2026-12-10T15:09:05+08:00",
-      "description": "記憶體漲價紅利退潮？南亞科、華邦電營收續創高4檔卻已月減、最慘近15％ 法人僅1檔喊「買進」 - 上市櫃 旺得富理財網",
-      "event": "記憶體漲價紅利退潮？南亞科、華邦電營收續創高4檔卻已月減、最慘近15％ 法人僅1檔喊「買進」 - 上市櫃 - 旺得富理財網",
-      "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-      "topic_id": "memory",
-      "topic_name": "記憶體",
-      "source_grade": "C_參考",
-      "relevance_score": 12,
-      "positive_count": 3,
-      "negative_count": 0,
-      "risk_flags": [],
-      "stocks": [],
-      "matched_topics": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "南亞科、華邦電、旺宏、力積電…記憶體股反彈外資卻只買這檔！股市老手提點先看3道續航關卡 - 今周刊",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUUhQX0JMOUZ0MWNpWHFxbkszLVBrNks5dlBrWlNJQ3BURnhacElBN1p6bDZMRXdLc2xrMTRKQmM4YTdXaWZ1S2lwM25hSzBfbVFsMkZCd3lNTC1BTTh2eUhiY3BFcmlJVWN5aUt3TjRUMXJBaWYwRTltR2diUmVNZw?oc=5",
-      "source": "今周刊",
-      "published": "2026-12-10T17:33:06+08:00",
-      "description": "南亞科、華邦電、旺宏、力積電…記憶體股反彈外資卻只買這檔！股市老手提點先看3道續航關卡 今周刊",
-      "event": "南亞科、華邦電、旺宏、力積電…記憶體股反彈外資卻只買這檔！股市老手提點先看3道續航關卡 - 今周刊",
-      "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-      "topic_id": "memory",
-      "topic_name": "記憶體",
-      "source_grade": "C_參考",
-      "relevance_score": 11,
-      "positive_count": 1,
-      "negative_count": 0,
-      "risk_flags": [],
-      "stocks": [],
-      "matched_topics": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "美光350億美元回購神救援！南亞科飆5％、品安漲停「記憶體大反攻唯獨華邦電卡關？」專家驚揭換手生死線 - 旺得富理財網",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYzhXQ1Z5UGlRSnQwVVczUWlEVGdFb1plT2FEMTNMa2JsQ1NFZkdld0dLMHB2S1FmVUZSbDJsZ1p6elVnZXFocENJaWJqanQya0EtZmRyeTgwVVdTQ084VWZpYXBsV3ZSY0E?oc=5",
-      "source": "旺得富理財網",
-      "published": "2026-12-10T13:09:01+08:00",
-      "description": "美光350億美元回購神救援！南亞科飆5％、品安漲停「記憶體大反攻唯獨華邦電卡關？」專家驚揭換手生死線 旺得富理財網",
-      "event": "美光350億美元回購神救援！南亞科飆5％、品安漲停「記憶體大反攻唯獨華邦電卡關？」專家驚揭換手生死線 - 旺得富理財網",
-      "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-      "topic_id": "memory",
-      "topic_name": "記憶體",
-      "source_grade": "C_參考",
-      "relevance_score": 11,
-      "positive_count": 1,
-      "negative_count": 0,
-      "risk_flags": [],
-      "stocks": [],
-      "matched_topics": [
-        "記憶體"
-      ]
-    },
-    {
-      "title": "記憶體11月營收一次看！南亞科連13月創高、華邦電首破300億 群聯年增330% - FTNN 新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ta2F6Z09IZ2pLOW9oZW42UVd4bllyT3M4bTZHcExVOGNhM3dIV3ptbWZycXpPanhuaTFtWURTTHNhWHFlTzM2VlFQcw?oc=5",
-      "source": "FTNN 新聞網",
-      "published": "2026-12-09T06:00:00+08:00",
-      "description": "記憶體11月營收一次看！南亞科連13月創高、華邦電首破300億 群聯年增330% FTNN 新聞網",
-      "event": "記憶體11月營收一次看！南亞科連13月創高、華邦電首破300億 群聯年增330% - FTNN 新聞網",
-      "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-      "topic_id": "memory",
-      "topic_name": "記憶體",
-      "source_grade": "C_參考",
-      "relevance_score": 11,
-      "positive_count": 1,
-      "negative_count": 0,
-      "risk_flags": [],
-      "stocks": [],
-      "matched_topics": [
-        "記憶體"
       ]
     }
   ],
@@ -419,32 +419,12 @@ const REPORT = {
         "3044",
         "3324"
       ],
-      "heat_score": 42,
+      "heat_score": 36,
       "positive_count": 0,
-      "negative_count": 0,
+      "negative_count": 1,
       "risk_flags": [],
       "topic_view": "焦點大事 今日新聞熱度較低，除非個股有重大消息，否則先列為次要觀察。",
       "items": [
-        {
-          "title": "盤前／台股3萬9000點保衛戰！台指期夜盤跌101點、輝達連5黑 Fed升息決策倒數 - FTNN 新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5peWszMWM1RjlIajN1VHpIQW8wd2xQRm9ZT2Z0WUg2cU16X3kwd2lhU1BFTzNsSEc1TzJvcUFleE1fX01HMEZvREl2VQ?oc=5",
-          "source": "FTNN 新聞網",
-          "published": "2026-12-09T08:30:00+08:00",
-          "description": "盤前／台股3萬9000點保衛戰！台指期夜盤跌101點、輝達連5黑 Fed升息決策倒數 FTNN 新聞網",
-          "event": "盤前／台股3萬9000點保衛戰！台指期夜盤跌101點、輝達連5黑 Fed升息決策倒數 - FTNN 新聞網",
-          "view": "先判斷它對台指期、台幣、台積電與外資風險偏好的影響，再看開盤後是否有承接。",
-          "topic_id": "focus",
-          "topic_name": "焦點大事",
-          "source_grade": "C_參考",
-          "relevance_score": 10,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "焦點大事"
-          ]
-        },
         {
           "title": "台指期夜盤狂飆千點、現貨卻失守39,000！外資連5賣破1,208億、期貨淨空單重返10萬口 - LIFE 生活網",
           "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQS3M3OE5QMkVvamZ6NTZZMUd3VmhHcmVwRHlYVWE1YW1qX2l0TGhES1M3V0NmQTViRzVlQ01Gd3d5OTdtQ0VwQU9VcU9zUVZpU2o4aDYzX0hnUXJ5X09wU1RsVU4yY0NCWU5Ydy1wSWNHUDZqYlYzNEY5MzZ6RkVIcG9zTEpOMDZ0cjlxV3pyQjJpZDVLQm9mYTk4N0R1aGdXZk1ZdVFnMUtwZ3ZDbHVQNlV1OVZvSUU3dl9td1RUTU9zRy1tNUdzWDlZNXR6Q2NnWExjYlhBWnM3dS1fbWJZREI3TGV0WGszOTRmdjdUQU91QkhQaVRTR1k3X2l3OWp5TDRNSG0wTEJveFFOV2twdjdWcDdsNm5sS0h1c0x0b0RPQ3BCTVlYUzcteVFIVUxzbnRRZXFRZ1NGUQ?oc=5",
@@ -464,6 +444,26 @@ const REPORT = {
           "matched_topics": [
             "焦點大事"
           ]
+        },
+        {
+          "title": "美股重挫！ 投顧：台股留意權值股賣壓、37000點支撐 - ETtoday新聞雲",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41eVBuQjljUExnWWFmVFE1WlhIeFh0NzFkdU1TeWMzOXAySmNvM3NBcGYxSktFeGhhU2M2bkxCUm1rSHVZb19YYjFvbUZKeW0wb0kwRDF1UFdzWTl1OUHSAVBBVV95cUxPdFp2SERVMnlSYWRXZ1VGQTFZNEtFUm5tc3ZoUTdWSnctM200N3dCSmZRTjRjNEV6Rm5HcWdjbFAwNnFxaTU0b1BNTEJwUzBOaw?oc=5",
+          "source": "ETtoday新聞雲",
+          "published": "2026-12-11T08:27:00+08:00",
+          "description": "美股重挫！ 投顧：台股留意權值股賣壓、37000點支撐 ETtoday新聞雲",
+          "event": "美股重挫！ 投顧：台股留意權值股賣壓、37000點支撐 - ETtoday新聞雲",
+          "view": "先判斷它對台指期、台幣、台積電與外資風險偏好的影響，再看開盤後是否有承接。",
+          "topic_id": "focus",
+          "topic_name": "焦點大事",
+          "source_grade": "C_參考",
+          "relevance_score": 1,
+          "positive_count": 0,
+          "negative_count": 1,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "焦點大事"
+          ]
         }
       ]
     },
@@ -477,11 +477,11 @@ const REPORT = {
         "2360",
         "5347"
       ],
-      "heat_score": 37,
-      "positive_count": 1,
+      "heat_score": 52,
+      "positive_count": 3,
       "negative_count": 0,
       "risk_flags": [],
-      "topic_view": "AI 半導體／先進封裝 今日新聞熱度較低，除非個股有重大消息，否則先列為次要觀察。",
+      "topic_view": "AI 半導體／先進封裝 有題材但不是最強主線，適合等資金輪動或出現明確營收／法說訊號。",
       "items": [
         {
           "title": "集邦：Q3全球前十大晶圓代工產值創高 台積電市占飆74%穩居霸主 世界先進、力積電營收齊步增 - 鉅亨網",
@@ -505,6 +505,26 @@ const REPORT = {
           "matched_topics": [
             "AI 半導體／先進封裝"
           ]
+        },
+        {
+          "title": "多晶片AI封裝拉長測試時間 京元電、旺矽、中華精測11月營收創高 - TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xNEp1RFdVR21EWHhCd2FoTDMtYzZEYV8xSzU0bGVVVzNUREhVSjhxNmd6T1AwbVdILWE5eGgxdnNpeEtLbUFxYksycFpNZw?oc=5",
+          "source": "TVBS新聞",
+          "published": "2026-12-11T14:29:00+08:00",
+          "description": "多晶片AI封裝拉長測試時間 京元電、旺矽、中華精測11月營收創高 TVBS新聞",
+          "event": "多晶片AI封裝拉長測試時間 京元電、旺矽、中華精測11月營收創高 - TVBS新聞",
+          "view": "重點看台積電、先進封裝、ASIC、HBM、測試設備是否延續訂單能見度。",
+          "topic_id": "ai_semiconductor",
+          "topic_name": "AI 半導體／先進封裝",
+          "source_grade": "C_參考",
+          "relevance_score": 3,
+          "positive_count": 3,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "AI 半導體／先進封裝"
+          ]
         }
       ]
     },
@@ -516,73 +536,51 @@ const REPORT = {
         "3017",
         "3324"
       ],
-      "heat_score": 71,
-      "positive_count": 3,
+      "heat_score": 55,
+      "positive_count": 1,
       "negative_count": 0,
       "risk_flags": [],
-      "topic_view": "散熱 題材熱度偏高，適合觀察是否有族群同步與量價延續，不宜只看單一個股急拉。",
+      "topic_view": "散熱 有題材但不是最強主線，適合等資金輪動或出現明確營收／法說訊號。",
       "items": [
         {
-          "title": "【12:54 即時新聞】雙鴻(3324)股價走強，AI液冷散熱營收創高成盤中焦點 - CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2U4YnkzQm5jUjFyckZ1c3hZdXU2UmIwNFhFU0hac0VvNzBfWWI0MGNUei1Oa2dWVk9TZXFwbnFyYnV0Y3hPbjhlWVhIa1A4dVdjSjJEUDN4NEExQ1BhSmItcnpBX0JUWnRDYnpFdHg0VjR0Wm45NGd0LURHY0JQbFRFTmdWZzQwNmhBTGd3?oc=5",
-          "source": "CMoney投資網誌",
-          "published": "2026-12-09T12:54:20+08:00",
-          "description": "【12:54 即時新聞】雙鴻(3324)股價走強，AI液冷散熱營收創高成盤中焦點 CMoney投資網誌",
-          "event": "【12:54 即時新聞】雙鴻(3324)股價走強，AI液冷散熱營收創高成盤中焦點 - CMoney投資網誌",
-          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。 關聯標的：3324 雙鴻。",
+          "title": "《DJ在線》三星併美冷卻系統廠，凸顯AI散熱地位- 新聞 - MoneyDJ",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDh4b1FkbmFBSzNxeGwzcWN5WmRhRy01cXJZR0hLNXQzMkE0MERTRmNyTjZXOTdNM3JFdFFpNk5xR0tobU14T2dYS2ZWTjFhM1VQQzRaZVR0dTQ2ZFZIWWlDaWNQVTRJRTF0UHJwVWlWaUFLTEhiUjRUUTZ6a1FTX0lEN3ZkNHR4cGZ1OW9rMVU4QQ?oc=5",
+          "source": "MoneyDJ",
+          "published": "2026-12-11T09:52:00+08:00",
+          "description": "《DJ在線》三星併美冷卻系統廠，凸顯AI散熱地位- 新聞 MoneyDJ",
+          "event": "《DJ在線》三星併美冷卻系統廠，凸顯AI散熱地位- 新聞 - MoneyDJ",
+          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。",
           "topic_id": "thermal",
           "topic_name": "散熱",
-          "source_grade": "C_參考",
-          "relevance_score": 5,
-          "positive_count": 2,
+          "source_grade": "B_主流財經",
+          "relevance_score": 1,
+          "positive_count": 0,
           "negative_count": 0,
           "risk_flags": [],
-          "stocks": [
-            "3324"
-          ],
+          "stocks": [],
           "matched_topics": [
             "散熱"
           ]
         },
         {
-          "title": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 - 聚財網",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VNlRlR0I0b00xTVlRcGV1OV9IbEVXN3djUnRyVE9NS3lLZmFweHJXOVY3a1AtMk44a2Y4aUwzWEpfLXZZQ01rclBJbmk?oc=5",
-          "source": "聚財網",
-          "published": "2026-12-09T03:12:38+08:00",
-          "description": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 聚財網",
-          "event": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 - 聚財網",
+          "title": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 - 旺得富理財網",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBab1lWUm00WHIxTHVpS1pySkMxb2k5TUR4d3ZvTHVsTERhN0RjcmVBQjJXanZKc1lNTFdtLU0tcG96eGlQbkpEWlJmNVZ4VDdMVC1ZU1NQR1VON0J3ZmdZclJBWk5kdGhXcVE?oc=5",
+          "source": "旺得富理財網",
+          "published": "2026-12-11T12:30:48+08:00",
+          "description": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 旺得富理財網",
+          "event": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 - 旺得富理財網",
           "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。 關聯標的：3017 奇鋐、3324 雙鴻。",
           "topic_id": "thermal",
           "topic_name": "散熱",
           "source_grade": "C_參考",
-          "relevance_score": 4,
-          "positive_count": 0,
+          "relevance_score": 3,
+          "positive_count": 1,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [
             "3017",
             "3324"
           ],
-          "matched_topics": [
-            "散熱"
-          ]
-        },
-        {
-          "title": "Vera Rubin需求帶動 台灣五大散熱廠11月合計營收年增50% - TVBS新聞",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WTUotbmZqUkRsRjJOZTdDY2hyYXhSblZFeTNnbms2dGYwb3BtOEUtWVNCTnpjdURLRTIxSlZiYmJzS2RhM2RMUERSU0NKdw?oc=5",
-          "source": "TVBS新聞",
-          "published": "2026-12-09T12:04:00+08:00",
-          "description": "Vera Rubin需求帶動 台灣五大散熱廠11月合計營收年增50% TVBS新聞",
-          "event": "Vera Rubin需求帶動 台灣五大散熱廠11月合計營收年增50% - TVBS新聞",
-          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。",
-          "topic_id": "thermal",
-          "topic_name": "散熱",
-          "source_grade": "C_參考",
-          "relevance_score": 2,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
           "matched_topics": [
             "散熱"
           ]
@@ -634,33 +632,12 @@ const REPORT = {
       "name": "光通訊／CPO",
       "description": "CPO、矽光子、800G、1.6T、光模組、光收發、InP、雷射。",
       "core_stocks": [],
-      "heat_score": 33,
+      "heat_score": 25,
       "positive_count": 0,
       "negative_count": 0,
       "risk_flags": [],
       "topic_view": "光通訊／CPO 今日新聞熱度較低，除非個股有重大消息，否則先列為次要觀察。",
-      "items": [
-        {
-          "title": "光通訊逆勢走強！蘋果招兵買馬引爆矽光子行情，14檔概念股、2檔個股解析 - CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Oa3lqdkUzYi1VM0hlNHpQN3lMalhSQ2dvRi00LU9wdXN2ZEM5NVVxV2RqTUJTd19fZS13eDNZVURDUTgzeGVxNTRTQXJjYkxOcWp0eTAzR1NLMWNJU1hFNkpubEJBYXgzVWVRX2drYlBTLTFiTUh2UU1zcVBwZw?oc=5",
-          "source": "CMoney投資網誌",
-          "published": "2026-12-09T15:34:11+08:00",
-          "description": "光通訊逆勢走強！蘋果招兵買馬引爆矽光子行情，14檔概念股、2檔個股解析 CMoney投資網誌",
-          "event": "光通訊逆勢走強！蘋果招兵買馬引爆矽光子行情，14檔概念股、2檔個股解析 - CMoney投資網誌",
-          "view": "光通訊與 CPO 偏中長線成長題材，短線需分辨實際出貨進度與純概念拉抬。",
-          "topic_id": "optical",
-          "topic_name": "光通訊／CPO",
-          "source_grade": "C_參考",
-          "relevance_score": 6,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "光通訊／CPO"
-          ]
-        }
-      ]
+      "items": []
     },
     {
       "id": "pcb_ccl",
@@ -670,17 +647,17 @@ const REPORT = {
         "3044",
         "4958"
       ],
-      "heat_score": 68,
-      "positive_count": 1,
-      "negative_count": 0,
+      "heat_score": 83,
+      "positive_count": 4,
+      "negative_count": 1,
       "risk_flags": [],
-      "topic_view": "PCB／CCL 題材熱度偏高，適合觀察是否有族群同步與量價延續，不宜只看單一個股急拉。",
+      "topic_view": "PCB／CCL 今日新聞熱度高且偏正向，可列為盤前第一層觀察；但若開高急拉，要避免追在情緒高點。",
       "items": [
         {
           "title": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 - 經濟日報",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQUlViSHpPeDVlY29yaHFNNE5NcVlUQnE3ZThTcXRGNHgxYTVPOVVTRDlaTDV6Zml5WEwxVHNSeGFDcnVHUHhRSW15SzNpU0dYVDU3dThWNEVCbkZI?oc=5",
           "source": "經濟日報",
-          "published": "2026-12-09T16:00:00+08:00",
+          "published": "2026-12-10T16:00:00+08:00",
           "description": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 經濟日報",
           "event": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 - 經濟日報",
           "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。",
@@ -697,18 +674,18 @@ const REPORT = {
           ]
         },
         {
-          "title": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPajVBOWh3OUNFb1BkQlFEaXVhdHhGdnBVc3dBeE1BNEZsRGNpSzh0NHJaOXNMNFR4SVQ4V0t3d0RWTS1kVFN5NjcwSUtKUk1ka09XazdFQVV3UGNXX1oyR0ZkaUIwU2NRamxmSzBSQVlqWjB6QkttZzRkdUtadHVscWpBc1g2S1JlOUhZTmxhREZPNF9PUHF6VUZQNWZ4V0EwTHgtLW53QU80TDN1SFVSa0ItWU5YODNSMFB5QTdES2dQcDlIcnZKaHpqNTlnSjJtQXIxOGoxallhbmF6a2JEekRGbzFtWjlYcHkwYkRscEhwQlZHNGlHUUlVRWJ3a2VXVzhMcy0wWldjS3B0SmVTSE9DTjFtSVJFZ2VYenQwc3htemVmT1J0YlEyTUlwR0xMWjFaN2pvOFBUTlJPdHBTUzJ6bkszWl9hN05lenJkYldoLWotZnV2dFNHRGVsekdPbDNqbDNxZUZwZHhJRkVMSWZNLW9HTjQwMGF1OUpKN29qZHVESW9yT1Z1dWo1dWpZWnJBeW9WR2pQbVI3dVUxTnZSSDBldmNEam0yaS1BM3E5MVNFUFJDbE0xOVlhRzhzcFJvRkRhS1p2eDNER28yWF9YeG5Qcm4yR21UM1FEVzVULUtDeUR5cDd3RXVnTFJiRVI3NmdNY25OWG9PTG1Nc3Izdm1ZbWFGWUkyTnJYVEczRnVXYzZzeldqRUsweERSZFZzQm9qeHlzN0xOT3dDTGVzTWQ1OW9m?oc=5",
-          "source": "永豐金證券",
-          "published": "2026-12-09T16:32:31+08:00",
-          "description": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 永豐金證券",
-          "event": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 - 永豐金證券",
+          "title": "台光電、台燿、聯茂、欣興、景碩、南電、臻鼎、健鼎、華通、金居…PCB跌停免驚！11月營收超優法人一口氣全評- 上市櫃 - 旺得富理財網",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZ1ZiVWNOaGlUVGQ1MHZGM3lxZWtpcERvaWJxZDF0ai1hTFpVX1NxSGxvY3NVLWNxcXZQbnRoUS1CRlBJX1ZrRlYyZHJzZUthMG9uVndqT1pnQlU3V3kyZzVFOTFRU3pTc3c?oc=5",
+          "source": "旺得富理財網",
+          "published": "2026-12-11T10:49:52+08:00",
+          "description": "台光電、台燿、聯茂、欣興、景碩、南電、臻鼎、健鼎、華通、金居…PCB跌停免驚！11月營收超優法人一口氣全評- 上市櫃 旺得富理財網",
+          "event": "台光電、台燿、聯茂、欣興、景碩、南電、臻鼎、健鼎、華通、金居…PCB跌停免驚！11月營收超優法人一口氣全評- 上市櫃 - 旺得富理財網",
           "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。 關聯標的：3044 健鼎。",
           "topic_id": "pcb_ccl",
           "topic_name": "PCB／CCL",
           "source_grade": "C_參考",
-          "relevance_score": 16,
-          "positive_count": 0,
+          "relevance_score": 14,
+          "positive_count": 1,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [
@@ -719,19 +696,19 @@ const REPORT = {
           ]
         },
         {
-          "title": "CCL三雄腳軟 族群哀鴻遍野！「這3檔」逆勢上漲高舉戰旗 - 三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Va0lDMEpxZW1Pcmc4N25tUy1zYnVpNTMzblk1MEJuRkhoQzlMc19BMThTLU9wYzFJMExJMUUyczk4eWdQYTB6ekNaZw?oc=5",
-          "source": "三立新聞",
-          "published": "2026-12-09T11:29:14+08:00",
-          "description": "CCL三雄腳軟 族群哀鴻遍野！「這3檔」逆勢上漲高舉戰旗 三立新聞",
-          "event": "CCL三雄腳軟 族群哀鴻遍野！「這3檔」逆勢上漲高舉戰旗 - 三立新聞",
+          "title": "聯茂（6213）做什麼？獲利亮眼、營收創高，股價卻重挫跌停？CCL大廠動能與成長全解析｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxPTjVLcTdLWk9aeDNPdHZTclhraHBzMkYtaXZudlNERGp3dnhOTVZTLW9UMER4YmxSYUdjTm5jYU1ENTB2NVdreFZ2WS1nZG44eldLelp0LXhHRXdGQ1ZsVWpWb1JreXc3RnlTaFNlNG1udndsaG40YUdoREhoMExuY01TWTVPQ0JxSWdJdHlvTnZDdWpLWGVORVZhN1puMXU2aGNIMzQtY3dOZ0FmVlZUNXRHdnEydHoxanUtQUZKd29jX3pEVF9mRHBXdnJnOWJfYXdxS0FiLWZLZmNFaHNtWlZlUjFmX2VpcFdtcWhhbThPcDlLV0hIY0VKamluNGQ2WGV4eVhMbHdTVnlOLUtSR1M4R0NlUV83bEdLZG55ZGFtanh5ZFFKLVBIdzliQ2JVNVBWVEJiUE9HMXI2SERScmdWVTNaek5US1N6d0tyRHRpcmRLMzNWYzhGcl9hcmliNDR1ckRrWlFmLUxWdkhpbzFiVkRrRmI2aTVvaXY3c1JtYzIwUmtuR0Q4eVhNb1YxOUZGZTI5Tk9sbktpVTdiRkRtNUU1YnkzRHppNjRMOWVGc0pfMzlseFdoWkxxTE9pcUhUWG12NTUzd3h0R1UyWmc3R1VlMGV6M0doT0ZRU2lnbHRuazhpdl9NbUs3QmJCQ1RVSjhLVQ?oc=5",
+          "source": "永豐金證券",
+          "published": "2026-12-11T15:43:54+08:00",
+          "description": "聯茂（6213）做什麼？獲利亮眼、營收創高，股價卻重挫跌停？CCL大廠動能與成長全解析｜豐雲學堂2026 年 12 月 永豐金證券",
+          "event": "聯茂（6213）做什麼？獲利亮眼、營收創高，股價卻重挫跌停？CCL大廠動能與成長全解析｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。",
           "topic_id": "pcb_ccl",
           "topic_name": "PCB／CCL",
           "source_grade": "C_參考",
-          "relevance_score": 4,
-          "positive_count": 1,
-          "negative_count": 0,
+          "relevance_score": 6,
+          "positive_count": 3,
+          "negative_count": 1,
           "risk_flags": [],
           "stocks": [],
           "matched_topics": [
@@ -739,19 +716,19 @@ const REPORT = {
           ]
         },
         {
-          "title": "CCL族群哀鴻遍野 這3檔逆勢上漲高舉戰旗 - 鏡週刊Mirror Media",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lOEQ4TlgtSWtBbkpldGVPMmhZWlQ1bS0xLUxpUGFfQjI3eGVHUXVhTXYwNGJRVDN2c3o1SnNuQnNNZE1YaEhhRHdYeU16ZGpDYWpXVzA5ZDh1SHA5?oc=5",
-          "source": "鏡週刊Mirror Media",
-          "published": "2026-12-09T11:28:00+08:00",
-          "description": "CCL族群哀鴻遍野 這3檔逆勢上漲高舉戰旗 鏡週刊Mirror Media",
-          "event": "CCL族群哀鴻遍野 這3檔逆勢上漲高舉戰旗 - 鏡週刊Mirror Media",
+          "title": "【12/11 產業即時新聞】CCL銅箔基板重挫殺盤亮燈，AI伺服器高檔籌碼鬆動陷修正 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWDVSZG12NThMTC1Qdlc0QUlEOGMzTDkzUXZVSjQwMnUwUVV4SEhXbDBya3JSakZibXV2cS05Q3o4VUxsVEVDWDdqNjdBMUNTdHhQQ0U1MkRsa0loVG5kNkNxM3FoZWdkUkZ5LUNSUDRHZEdUMGtkeHlpV2duaHRhdU9VVWFkek9wYlk5Mi1R?oc=5",
+          "source": "CMoney投資網誌",
+          "published": "2026-12-11T10:30:34+08:00",
+          "description": "【12/11 產業即時新聞】CCL銅箔基板重挫殺盤亮燈，AI伺服器高檔籌碼鬆動陷修正 CMoney投資網誌",
+          "event": "【12/11 產業即時新聞】CCL銅箔基板重挫殺盤亮燈，AI伺服器高檔籌碼鬆動陷修正 - CMoney投資網誌",
           "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。",
           "topic_id": "pcb_ccl",
           "topic_name": "PCB／CCL",
           "source_grade": "C_參考",
-          "relevance_score": 4,
-          "positive_count": 1,
-          "negative_count": 0,
+          "relevance_score": 5,
+          "positive_count": 0,
+          "negative_count": 1,
           "risk_flags": [],
           "stocks": [],
           "matched_topics": [
@@ -777,6 +754,26 @@ const REPORT = {
           "matched_topics": [
             "PCB／CCL"
           ]
+        },
+        {
+          "title": "〈台股開盤〉AI投資疑慮及Fed升息陰影夾擊 台股早盤大跌逾1800點 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FV3NJTGdVc0NuSExnSS1lRUNzR251NW9uNjYwVEJfZDhNYTlHTHN2MkdvNHJBVjlGaEN1eHBBd0wxNGZIRkFfdjZNcHRkV0lFcDdWZERuNjJnVUxPMklEb0pDT3I?oc=5",
+          "source": "TradingView",
+          "published": "2026-12-11T09:38:00+08:00",
+          "description": "〈台股開盤〉AI投資疑慮及Fed升息陰影夾擊 台股早盤大跌逾1800點 TradingView",
+          "event": "〈台股開盤〉AI投資疑慮及Fed升息陰影夾擊 台股早盤大跌逾1800點 - TradingView",
+          "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。",
+          "topic_id": "pcb_ccl",
+          "topic_name": "PCB／CCL",
+          "source_grade": "C_參考",
+          "relevance_score": 1,
+          "positive_count": 0,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "PCB／CCL"
+          ]
         }
       ]
     },
@@ -787,17 +784,39 @@ const REPORT = {
       "core_stocks": [
         "2327"
       ],
-      "heat_score": 65,
+      "heat_score": 61,
       "positive_count": 2,
       "negative_count": 0,
       "risk_flags": [],
-      "topic_view": "被動元件 題材熱度偏高，適合觀察是否有族群同步與量價延續，不宜只看單一個股急拉。",
+      "topic_view": "被動元件 有題材但不是最強主線，適合等資金輪動或出現明確營收／法說訊號。",
       "items": [
+        {
+          "title": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KaEpYUkptNDNlSTlpTmFBbkJ4NzUwZEQ2ZlN1VzlmMVRXU2xKTEdfUlhrU18td2QtQmd5UGs4d3lERy1rMGt6N3NBbFpCUC1BXzQ2NzZzUVp6UdIBX0FVX3lxTE5DWnRjNklTU2V4OUtCX1gxTmQ1QWl2MmJJeENtQV9LQ2Y1eU5Pbm9lWXlYb2FYX2tjSlVPdFU0VU9ycWZqY0JxaHY1cTViZUVrdmJsbDNvSlhiV3dXb2Mw?oc=5",
+          "source": "經濟日報",
+          "published": "2026-12-10T11:00:00+08:00",
+          "description": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 經濟日報",
+          "event": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 - 經濟日報",
+          "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。 關聯標的：2327 國巨。",
+          "topic_id": "passive",
+          "topic_name": "被動元件",
+          "source_grade": "B_主流財經",
+          "relevance_score": 16,
+          "positive_count": 2,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "2327"
+          ],
+          "matched_topics": [
+            "被動元件"
+          ]
+        },
         {
           "title": "MLCC 太缺！ 台製造商漲價逾九成 急單恐須開出數倍價格才可能有貨 - 經濟日報",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sVDR5Uy11VC13WGhpRGhyRzNnYXN0cWNnXzh2STZwZjRxRmRTbm9mTER1bkg1UVA4bWNvZ0FCN2wzTUdEcGJaS3ZiQnlnWXFFTmNqY3ZGRnZfZ9IBX0FVX3lxTE5wektHZFFkUXphTndtMVJFbUJobWVXSUUzX2ZpbHJneEVrYnFBdlFYNWEtMEhfbHg2UmNjUVhNR0VIeHlPdDhiX0hfM1Q1U3cyTHV2TWJXSDgwSXN5d2lz?oc=5",
           "source": "經濟日報",
-          "published": "2026-12-09T16:00:00+08:00",
+          "published": "2026-12-10T16:00:00+08:00",
           "description": "MLCC 太缺！ 台製造商漲價逾九成 急單恐須開出數倍價格才可能有貨 經濟日報",
           "event": "MLCC 太缺！ 台製造商漲價逾九成 急單恐須開出數倍價格才可能有貨 - 經濟日報",
           "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。",
@@ -814,60 +833,18 @@ const REPORT = {
           ]
         },
         {
-          "title": "MLCC漲不停難救股價！被動元件綠光罩頂、國巨領軍4連跌 禾伸堂、華新科攜23檔同步收黑 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQUXlJUVR6Q0NZRklzLVk3TFFYdU9ZRWZPUjlCVlNScTEteFN1SGJJWEhiZ1BNRTV1R1RWeTJTOU15b3VuT0FrbkM2LXZSU1RDM1diMmR0MDBXS2FUa08xOFJFNXBBY2F6NTBWekVvOGxxY0QwdjkzUWZVM2c2c3ktdkxzWTdzRmllYmEzekpEOWdpSkRSZGFXdUdMUlctYjA4MU5LdzRtRllycnp3ODZrXzc0dG5VYWsyREdSR0lmbnhXSEtnZ0plX3h4cHczb1B4bzZRZ0tsZFdta0NQQ3F4Qm5VUDhXckxqdW9Ldk1hTFVBM1h1TnNHTElIVUZLbkp0OHZLcExZRnRCLURJNkJIb2NuVTFQV0UwcjNTTEwwMlp4ZVhFQzJUU1VVTDIxMkpZb05jMUhkM2ltM1pGc1VoTWpETzJaVHVRdVN4ZEVyX056dHBXcDc2MTUzT2JqYWNzdnQwcThNS0dfd282UDZBR1hEYWVkNjB4Q1MyNzZtOVl5VU9sMDZ0UGg5Qk5EM3lKemduR2xfS0NxeWdsd2hJZEsza2NiMW4tb0hzVjYtWlVwcTZRVmpPZkx0UmR4MXFEbWdHeUs2eHdTbzJHMmJuOTIxY0JjSUs2Y3p6YkQ3Mk4xRFY4M1hWMzdyY0YwZlJoSDVGdUx3?oc=5",
-          "source": "Yahoo股市",
-          "published": "2026-12-09T20:30:00+08:00",
-          "description": "MLCC漲不停難救股價！被動元件綠光罩頂、國巨領軍4連跌 禾伸堂、華新科攜23檔同步收黑 Yahoo股市",
-          "event": "MLCC漲不停難救股價！被動元件綠光罩頂、國巨領軍4連跌 禾伸堂、華新科攜23檔同步收黑 - Yahoo股市",
+          "title": "被動元件全軍覆沒！國巨、華新科、禾伸堂全亮綠燈「這檔」營收雙增也救不了、同鈺邦等11檔重摔逾9% - FTNN 新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NHlOUHNWWmlnU2VoMVJBZndrTGxUczhoZnlVWGhYYmVNVG1xdzFDSmtLbkV0WU9RMWFteXppaV9iSWx0RWJ5bnhWVQ?oc=5",
+          "source": "FTNN 新聞網",
+          "published": "2026-12-11T10:25:00+08:00",
+          "description": "被動元件全軍覆沒！國巨、華新科、禾伸堂全亮綠燈「這檔」營收雙增也救不了、同鈺邦等11檔重摔逾9% FTNN 新聞網",
+          "event": "被動元件全軍覆沒！國巨、華新科、禾伸堂全亮綠燈「這檔」營收雙增也救不了、同鈺邦等11檔重摔逾9% - FTNN 新聞網",
           "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。 關聯標的：2327 國巨。",
           "topic_id": "passive",
           "topic_name": "被動元件",
           "source_grade": "C_參考",
-          "relevance_score": 10,
+          "relevance_score": 7,
           "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [
-            "2327"
-          ],
-          "matched_topics": [
-            "被動元件"
-          ]
-        },
-        {
-          "title": "被動元件：AI帶動高階需求，價格走勢呈現分化 - 台灣好新聞",
-          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNmJvazktQmpuTlZrbnpTY2xOUUIyem9jODhYRjlTYnE1U0ZnT01Ta1o5OUl0bXhhU0cxTGp3NXFvaTBjVlV3bklMVjJzN294YlJSRmZDRXcyeHJfTXNLYV9GTnRuZk5wSFBmVTMyWThMbkdjMG9IWEJ3NW1UZ3JGbzZ3cC15SVNnbTRJaW80Ujc1Zzhic3h6dUg3LVpPQXVPaER0N01wZGJkaFlhMTZ1akhyekVRdmVsaU5qRzFhMm55bU45SWM1NW13ZEVTbW9ZV2JNV1VWX1M3cWhJb3dYUHU1eXo1aEl1cGZkaVZlcW16RzYxbzkzV2J5U0hJMThJa1Z4WXlUZnpXejhIYnAwMlVlVWxTc2drTnF3MzdDZlZrVFp1alVNdVRYT1VfSEFNY3B4d2Q4ZzJTRXdjM0J3NWdTT3doX3NPdnJBZzhkUXhXc0M4QkRNREdvdnZYeE5nd3FpdWR2R0c?oc=5",
-          "source": "台灣好新聞",
-          "published": "2026-12-09T10:32:14+08:00",
-          "description": "被動元件：AI帶動高階需求，價格走勢呈現分化 台灣好新聞",
-          "event": "被動元件：AI帶動高階需求，價格走勢呈現分化 - 台灣好新聞",
-          "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。",
-          "topic_id": "passive",
-          "topic_name": "被動元件",
-          "source_grade": "C_參考",
-          "relevance_score": 6,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "被動元件"
-          ]
-        },
-        {
-          "title": "山頂全冤魂！國巨營收180億再創新高…3大投顧齊喊買「目標價最高812元」 散戶卻怕爆：12月股東發聖誕樹- 上市櫃 - 旺得富理財網",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWm0wQ0taSjQ0cTRET01LN1I0enFOclctdl9xSnROelFzV0d4bjNOcklvUE1oTldWRm5fMjZFY29vN0ZOZG9iMFNHckQwX29mcHplQjM2OFZPQ3hncHluckMxVHpjM3ZPZFE?oc=5",
-          "source": "旺得富理財網",
-          "published": "2026-12-09T11:16:26+08:00",
-          "description": "山頂全冤魂！國巨營收180億再創新高…3大投顧齊喊買「目標價最高812元」 散戶卻怕爆：12月股東發聖誕樹- 上市櫃 旺得富理財網",
-          "event": "山頂全冤魂！國巨營收180億再創新高…3大投顧齊喊買「目標價最高812元」 散戶卻怕爆：12月股東發聖誕樹- 上市櫃 - 旺得富理財網",
-          "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。 關聯標的：2327 國巨。",
-          "topic_id": "passive",
-          "topic_name": "被動元件",
-          "source_grade": "C_參考",
-          "relevance_score": 3,
-          "positive_count": 1,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [
@@ -886,12 +863,57 @@ const REPORT = {
       "core_stocks": [
         "2308"
       ],
-      "heat_score": 25,
-      "positive_count": 0,
+      "heat_score": 44,
+      "positive_count": 1,
       "negative_count": 0,
       "risk_flags": [],
       "topic_view": "電源／電力管理 今日新聞熱度較低，除非個股有重大消息，否則先列為次要觀察。",
-      "items": []
+      "items": [
+        {
+          "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
+          "source": "TVBS新聞",
+          "published": "2026-12-11T17:00:00+08:00",
+          "description": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 TVBS新聞",
+          "event": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+          "view": "AI 資料中心用電需求上升，電源與電力管理偏中長線，但仍需看法人承接。 關聯標的：2308 台達電。",
+          "topic_id": "power",
+          "topic_name": "電源／電力管理",
+          "source_grade": "C_參考",
+          "relevance_score": 7,
+          "positive_count": 0,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "2308"
+          ],
+          "matched_topics": [
+            "電源／電力管理"
+          ]
+        },
+        {
+          "title": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQTTllbXExZzg2UnNodW9SS0FhampPU0VZN0YxQ2xvVzlPOENCckM4dUJtSzl2RkRRdzBjbGc1azQ5aHlCX3JTUnZfTm9TdGNXNnJJcVVFRmJzbWJfSGV4T0w2Y09Sd0dTRXhrdEw0OTRHcTc3RWN5TDhRRXBpS2Vjakt4ZnJ2dlk0WmtMZ2pQd0JWUjViX1BPYWRuM0N5dWY0VE0xREliVUNoSTZQUzZ4ZnZ4Q1JWQjVydHdVNEQwRGhkQ25WQWhEY3VLSjdHRW1KOF9aSFc4dWlVTEloMTYxUnhBSXRfRFlodHJPcFF6Ukk2YUNOS2JjOU5uWDY0RGFGVlV0NXhlVkxvT3RXVmRYU19YM0lheTJwSmZuVjNLcDBrQmJNRlVxbHZ1a2NUNTI3TVR1cXM1REhkUHE4cFNHcmFVRFRqY29LTWdoZGkzeDFhdHRaMC11dkU5aUtSeXhzenpWN0loeW02RFVRYXFVSVY5SGpUbk1RSDViemYwOHRESXNrZGFZQW5nTVZlMWdTeFBiejR1MWx2dHAydjQ0MnNNYzhRWmdQZzA4OS1BeExsSWhJWmwta2toOG9YMjhtX1o1MW81WVNxVHRGOFF2MnBGbkRua1RFLWlIRTdaVTh2UU1RaGhLakJZSllwRWRva2ZUaW5fSzQ4T3REZmdjejhHNnZpTGFzbU9XOGZ3X2ZPc0JKQXM2b3ZLYnRqMXVXQmFIbV9mU0tfbWMzcG1MdVpReGVwOERzWkxHZkdtRTdVZ1ZETTRjd09YNEVSMVhVVThqLVpiRU1oOHltVExPaE0yU0lyWlFUUjQyeUxGdnp1eTFzTkdVc2tpOTBhZnpCZTR5QlNxcw?oc=5",
+          "source": "永豐金證券",
+          "published": "2026-12-11T10:38:37+08:00",
+          "description": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 永豐金證券",
+          "event": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
+          "view": "AI 資料中心用電需求上升，電源與電力管理偏中長線，但仍需看法人承接。 關聯標的：2330 台積電。",
+          "topic_id": "power",
+          "topic_name": "電源／電力管理",
+          "source_grade": "C_參考",
+          "relevance_score": 2,
+          "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "2330"
+          ],
+          "matched_topics": [
+            "電源／電力管理"
+          ]
+        }
+      ]
     },
     {
       "id": "memory",
@@ -899,8 +921,8 @@ const REPORT = {
       "description": "DRAM、NAND、HBM、SSD、模組、報價與缺貨循環。",
       "core_stocks": [],
       "heat_score": 100,
-      "positive_count": 5,
-      "negative_count": 0,
+      "positive_count": 6,
+      "negative_count": 1,
       "risk_flags": [],
       "topic_view": "記憶體 今日新聞熱度高且偏正向，可列為盤前第一層觀察；但若開高急拉，要避免追在情緒高點。",
       "items": [
@@ -917,6 +939,26 @@ const REPORT = {
           "source_grade": "B_主流財經",
           "relevance_score": 12,
           "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "記憶體"
+          ]
+        },
+        {
+          "title": "記憶體族群吹響反攻號角！南亞科、群聯領軍 內外資同步看多 目標價最高喊到「這價位」 - 工商時報",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90aVJjNkZJRnJlZFVDQ1B6RlNlTHM2aGNIdTVTcTZuTm5Ma0FSNkYzTHV1anFCcjRDV1EzMS0xa3UzTTQzS0pMVlJlYlF2VXhGTTJVMnVDYU5FeGtWenVJ?oc=5",
+          "source": "工商時報",
+          "published": "2026-12-11T03:00:00+08:00",
+          "description": "記憶體族群吹響反攻號角！南亞科、群聯領軍 內外資同步看多 目標價最高喊到「這價位」 工商時報",
+          "event": "記憶體族群吹響反攻號角！南亞科、群聯領軍 內外資同步看多 目標價最高喊到「這價位」 - 工商時報",
+          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
+          "topic_id": "memory",
+          "topic_name": "記憶體",
+          "source_grade": "B_主流財經",
+          "relevance_score": 7,
+          "positive_count": 0,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [],
@@ -945,6 +987,26 @@ const REPORT = {
           ]
         },
         {
+          "title": "記憶體超級週期亮警訊！NAND三週暴跌32% 南亞科、華邦電再遭重擊 - 聚財網",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE50b01PZ1hBalA3Y1JiYW0wZ19NazBWUlhQNllzSGNEUWRBNy04eFJTZ2NqS29GLUN1c1UtVGtqMVZqVi1QYzJtVmxuWE0?oc=5",
+          "source": "聚財網",
+          "published": "2026-12-11T18:58:02+08:00",
+          "description": "記憶體超級週期亮警訊！NAND三週暴跌32% 南亞科、華邦電再遭重擊 聚財網",
+          "event": "記憶體超級週期亮警訊！NAND三週暴跌32% 南亞科、華邦電再遭重擊 - 聚財網",
+          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
+          "topic_id": "memory",
+          "topic_name": "記憶體",
+          "source_grade": "C_參考",
+          "relevance_score": 12,
+          "positive_count": 0,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "記憶體"
+          ]
+        },
+        {
           "title": "記憶體漲價紅利退潮？南亞科、華邦電營收續創高4檔卻已月減、最慘近15％ 法人僅1檔喊「買進」 - 上市櫃 - 旺得富理財網",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yQTlObFF3TXF2bXRBeHpUYVh5RE9zQ3IxbElFREcwRXhqdlZFTnB6OV9jQkNXaEFKTERVRlhDRGUxSFRKVXI5NG1TMmg3MEx4RGZjU0l4ajZMSXBidjlkbzRveTJVWVRjeEE?oc=5",
           "source": "旺得富理財網",
@@ -957,6 +1019,26 @@ const REPORT = {
           "source_grade": "C_參考",
           "relevance_score": 12,
           "positive_count": 3,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "記憶體"
+          ]
+        },
+        {
+          "title": "南亞科、華邦電、旺宏…記憶體股半根跌停，營收好也沒用，後市還有戲？這檔最新目標價喊到600多 - 今周刊",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWWFNRDM3QW1PRlg2LUJyM0hOQU9xZlR3TUU2d0VqZ3h1NExfVS13b0JLaDFfaUZFUUtQZmxfc3ZxdFNFX2JreEhYdlJUY1E1Rk4tRHJ0b1ZRV3RlaEdQX3pZNmM4czA1M1l2NWNiQ2VHcHVZN2xBYmJmNldvUktuSA?oc=5",
+          "source": "今周刊",
+          "published": "2026-12-11T12:25:43+08:00",
+          "description": "南亞科、華邦電、旺宏…記憶體股半根跌停，營收好也沒用，後市還有戲？這檔最新目標價喊到600多 今周刊",
+          "event": "南亞科、華邦電、旺宏…記憶體股半根跌停，營收好也沒用，後市還有戲？這檔最新目標價喊到600多 - 今周刊",
+          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
+          "topic_id": "memory",
+          "topic_name": "記憶體",
+          "source_grade": "C_參考",
+          "relevance_score": 11,
+          "positive_count": 1,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [],
@@ -985,19 +1067,19 @@ const REPORT = {
           ]
         },
         {
-          "title": "美光350億美元回購神救援！南亞科飆5％、品安漲停「記憶體大反攻唯獨華邦電卡關？」專家驚揭換手生死線 - 旺得富理財網",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sYzhXQ1Z5UGlRSnQwVVczUWlEVGdFb1plT2FEMTNMa2JsQ1NFZkdld0dLMHB2S1FmVUZSbDJsZ1p6elVnZXFocENJaWJqanQya0EtZmRyeTgwVVdTQ084VWZpYXBsV3ZSY0E?oc=5",
-          "source": "旺得富理財網",
-          "published": "2026-12-10T13:09:01+08:00",
-          "description": "美光350億美元回購神救援！南亞科飆5％、品安漲停「記憶體大反攻唯獨華邦電卡關？」專家驚揭換手生死線 旺得富理財網",
-          "event": "美光350億美元回購神救援！南亞科飆5％、品安漲停「記憶體大反攻唯獨華邦電卡關？」專家驚揭換手生死線 - 旺得富理財網",
+          "title": "記憶體殺出跌停潮！華邦電、南亞科、群聯重挫 旺宏跌破90元 - 聚財網",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsYmQ1TjNsQzlNWEZTYlUyOHBGV1A5b09ZNmNhX2g0cjNPbTV2QUctVlA5TWRQVlh3Qm52NmhqRmhzeXNqNEhTZkNPNjA?oc=5",
+          "source": "聚財網",
+          "published": "2026-12-10T04:08:10+08:00",
+          "description": "記憶體殺出跌停潮！華邦電、南亞科、群聯重挫 旺宏跌破90元 聚財網",
+          "event": "記憶體殺出跌停潮！華邦電、南亞科、群聯重挫 旺宏跌破90元 - 聚財網",
           "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
           "topic_id": "memory",
           "topic_name": "記憶體",
           "source_grade": "C_參考",
           "relevance_score": 11,
           "positive_count": 1,
-          "negative_count": 0,
+          "negative_count": 1,
           "risk_flags": [],
           "stocks": [],
           "matched_topics": [
@@ -1005,58 +1087,58 @@ const REPORT = {
           ]
         },
         {
-          "title": "記憶體11月營收一次看！南亞科連13月創高、華邦電首破300億 群聯年增330% - FTNN 新聞網",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ta2F6Z09IZ2pLOW9oZW42UVd4bllyT3M4bTZHcExVOGNhM3dIV3ptbWZycXpPanhuaTFtWURTTHNhWHFlTzM2VlFQcw?oc=5",
-          "source": "FTNN 新聞網",
-          "published": "2026-12-09T06:00:00+08:00",
-          "description": "記憶體11月營收一次看！南亞科連13月創高、華邦電首破300億 群聯年增330% FTNN 新聞網",
-          "event": "記憶體11月營收一次看！南亞科連13月創高、華邦電首破300億 群聯年增330% - FTNN 新聞網",
-          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-          "topic_id": "memory",
-          "topic_name": "記憶體",
-          "source_grade": "C_參考",
-          "relevance_score": 11,
-          "positive_count": 1,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "記憶體"
-          ]
-        },
-        {
-          "title": "【12/09 產業即時新聞】電子上游-記憶體製造族群疲弱下挫，南亞科與華邦電遭法人調節走跌 - CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZktIVm9FLW9KOWY1VjZMeDhRNXhPZ2RzX2FGUnA4Yl8zQXhmUVhaUl9iT08yNnVZbkJiOElITVJ4UG85VE5BVnNhTHBUMFVHN3laclA2QVRldTMxeVcxV2t6ZTZydE1RcEdZRkx4TWliTFYzSHR0c1NlWXVFbHlGM0N0WWRxRFc5dGdJT293?oc=5",
-          "source": "CMoney投資網誌",
-          "published": "2026-12-09T09:30:19+08:00",
-          "description": "【12/09 產業即時新聞】電子上游-記憶體製造族群疲弱下挫，南亞科與華邦電遭法人調節走跌 CMoney投資網誌",
-          "event": "【12/09 產業即時新聞】電子上游-記憶體製造族群疲弱下挫，南亞科與華邦電遭法人調節走跌 - CMoney投資網誌",
-          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-          "topic_id": "memory",
-          "topic_name": "記憶體",
-          "source_grade": "C_參考",
-          "relevance_score": 9,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "記憶體"
-          ]
-        },
-        {
-          "title": "潘健成領息加碼自家股！群聯、威剛、南亞科11 月營收亮眼，記憶體景氣還能多久？｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMirgRBVV95cUxOV0Y0MzBnSVpkMGNZWTB2SWs5LXdhSHEzcEw2aHRhV040S1Y5dzI0QmhZTmc5N2ZSdHZGQjNwYllKUjBXWVMwSzRCZEoya05YaTdzbHgwa2dVY3BsR0J2VWhKWWdUTWNQYm1STnJ5VDQ2YjZENHI2OHBNa05TOVBtUnpCZHZXdjN1TllDbXFDTXlhUVlUNHFEYzVnYWU0YTdTdEotT1QxdGZDa3dDVTc2QkQ4Zkl6U0hRMEh0RWxNQ2p5TzNxdXdwX3VxR1hhV0g4bE5DOFJuaFJGYUhPMVctS0VnaTR0aUZGdl9iU1VUXzFSbW55MjI1STNxYkRCdGZ4d0Z5MW9Udmo1bEowTmdHOWxxV3B4Ymo1Z0Y5RHBZMm5admFwRmxJN0M5V2NhZDNncHF3MkltVktVWjVuOFdNVnJzX2swcEYxeks2UUFqMlpwSVlHcEwteDU5NlgyUkpDLUJDZjd6WkhCMVBTd3g3dDV1WUNHbk9NR3ZkMm5VbnVmTVdlQmMxZVpLaW1xM3d6RDlubEg1NDl2bEE4NTFCbENpN0QyTThQRk5TQ3dtV2ppdHJvZFBiQWRXaTUzZDhsM0JRRTRUQzdUWXh2eTRSN3dlVUhZa0FpZmJiZVhCeWZsLWVTMDlqbkhHUmtfLWxnODBYckRVRVZMdGNUR0M1Z000cUFWLTFTa1huR1JQSk9HeFgyNjhxeFprTW9zNUVURE5KaDZiVWJrV1NiVWc?oc=5",
-          "source": "永豐金證券",
-          "published": "2026-12-09T13:20:09+08:00",
-          "description": "潘健成領息加碼自家股！群聯、威剛、南亞科11 月營收亮眼，記憶體景氣還能多久？｜股市話題｜豐雲學堂2026 年 12 月 永豐金證券",
-          "event": "潘健成領息加碼自家股！群聯、威剛、南亞科11 月營收亮眼，記憶體景氣還能多久？｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "title": "🥰週五旺宏，群創，友達，力積電，華邦電，南亞科，走勢 - CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hTWpUd2dVd0xEaXhhZldQeDZzVkljV0p4MFh6U3V2TVJvTkMySjFHSGlvNWFzRXh5a01ETVNRZ3Bfazl5RUhVU0h2ZWJsVWtiSVkzMmY3Y0Y?oc=5",
+          "source": "CMoney",
+          "published": "2026-12-10T17:42:35+08:00",
+          "description": "🥰週五旺宏，群創，友達，力積電，華邦電，南亞科，走勢 CMoney",
+          "event": "🥰週五旺宏，群創，友達，力積電，華邦電，南亞科，走勢 - CMoney",
           "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
           "topic_id": "memory",
           "topic_name": "記憶體",
           "source_grade": "C_參考",
           "relevance_score": 8,
-          "positive_count": 0,
+          "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "記憶體"
+          ]
+        },
+        {
+          "title": "記憶體多空大分歧！華邦電、旺宏重挫 品安成交量暴增25倍 - 聚財網",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFdzVNdmJwR0lEOU84V0lxMFpuODRuMFNyWGNuZWxlTjlESENfYm4zeDVNX2hlNXUyMnl6RXR2c0M2ODU4SFdGTnUxV2g?oc=5",
+          "source": "聚財網",
+          "published": "2026-12-11T13:47:37+08:00",
+          "description": "記憶體多空大分歧！華邦電、旺宏重挫 品安成交量暴增25倍 聚財網",
+          "event": "記憶體多空大分歧！華邦電、旺宏重挫 品安成交量暴增25倍 - 聚財網",
+          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
+          "topic_id": "memory",
+          "topic_name": "記憶體",
+          "source_grade": "C_參考",
+          "relevance_score": 7,
+          "positive_count": 1,
+          "negative_count": 1,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "記憶體"
+          ]
+        },
+        {
+          "title": "外資喊「這記憶體」目標價636元！美光狂飆11％吹響反攻號角群聯也上看2700元、記憶體缺貨潮恐再延燒3年 - FTNN 新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rcnJGdjVYbjdwR0tNWDNnaTc2OUF0cHlWeTdhN0JrZ2o2QWVhelVRaUxIeXFSSmNyMnF4Y1VqOENWSl9aMy1sMzk0Zw?oc=5",
+          "source": "FTNN 新聞網",
+          "published": "2026-12-11T08:53:00+08:00",
+          "description": "外資喊「這記憶體」目標價636元！美光狂飆11％吹響反攻號角群聯也上看2700元、記憶體缺貨潮恐再延燒3年 FTNN 新聞網",
+          "event": "外資喊「這記憶體」目標價636元！美光狂飆11％吹響反攻號角群聯也上看2700元、記憶體缺貨潮恐再延燒3年 - FTNN 新聞網",
+          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
+          "topic_id": "memory",
+          "topic_name": "記憶體",
+          "source_grade": "C_參考",
+          "relevance_score": 6,
+          "positive_count": 1,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [],
@@ -1083,46 +1165,6 @@ const REPORT = {
           "matched_topics": [
             "記憶體"
           ]
-        },
-        {
-          "title": "記憶體三雄帶隊衝鋒 族群全面飄紅！「這6檔」猛漲逾3% - 三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4TmhOU3RqMzcyd1JVMXlBQ3ZvcTNiTXBaMUo5Z2NNM1ZOelNZZVp5b3lDZFZERldRRFV3LWxUVVVQMVk1MXhzUdIBTEFVX3lxTE0xQTEtaDVlWXZtdzNlVlBORjdUNm9tUm9hZk85OVhoMF9hQWo1ckFGNHBaZUhnTm1DQ0JWZTRHd3ZiUG1kdk0weE80ang?oc=5",
-          "source": "三立新聞",
-          "published": "2026-12-10T09:42:00+08:00",
-          "description": "記憶體三雄帶隊衝鋒 族群全面飄紅！「這6檔」猛漲逾3% 三立新聞",
-          "event": "記憶體三雄帶隊衝鋒 族群全面飄紅！「這6檔」猛漲逾3% - 三立新聞",
-          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-          "topic_id": "memory",
-          "topic_name": "記憶體",
-          "source_grade": "C_參考",
-          "relevance_score": 3,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "記憶體"
-          ]
-        },
-        {
-          "title": "記憶體三雄走弱 族群殺聲隆隆！「這4檔小兵」逆風抗跌成亮點 - 三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QSUg0WEgwWDh1c0FReTVnMkM2YTFLU0UwNWtIemN4ejRGTXM1UGxmaXh4d0xpcGg1NzdaSC1ndDBGNFdhUlJDN9IBTEFVX3lxTE9uT0VwYmQza0VCQTZTelBmRzBEWHhid3loS05zMmJDb1VfTVRZUGxWZHRBTWZ4MlB4WC1pUjV2SGxrZzhQX2JMbVZIdGo?oc=5",
-          "source": "三立新聞",
-          "published": "2026-12-09T09:29:00+08:00",
-          "description": "記憶體三雄走弱 族群殺聲隆隆！「這4檔小兵」逆風抗跌成亮點 三立新聞",
-          "event": "記憶體三雄走弱 族群殺聲隆隆！「這4檔小兵」逆風抗跌成亮點 - 三立新聞",
-          "view": "記憶體看報價、缺貨、HBM 與庫存循環；急漲後波動通常較大。",
-          "topic_id": "memory",
-          "topic_name": "記憶體",
-          "source_grade": "C_參考",
-          "relevance_score": 3,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "記憶體"
-          ]
         }
       ]
     },
@@ -1131,25 +1173,85 @@ const REPORT = {
       "name": "金融",
       "description": "金控、銀行、保險、殖利率、資金防守與指數穩盤。",
       "core_stocks": [],
-      "heat_score": 35,
+      "heat_score": 56,
       "positive_count": 1,
       "negative_count": 0,
       "risk_flags": [],
-      "topic_view": "金融 今日新聞熱度較低，除非個股有重大消息，否則先列為次要觀察。",
+      "topic_view": "金融 有題材但不是最強主線，適合等資金輪動或出現明確營收／法說訊號。",
       "items": [
         {
-          "title": "009816重壓3大金控！群創、貿聯-KY獲利創高被踢，台塑本業虧26億仍入列...「不配息0050」動能換股藏什麼玄機？ - 今周刊",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc0plbWdZRzRiaURUVXlpSTdfcXpaWmFSSzBlOWxfNk9PVGo1ZDBJclRvRktqUzBZNE15U2dRNGtDc3hBM3d1bU8zakoxM3VrZERJYWwyZUFXRGVMUExlR1BJZ1ZXbTBHOUI1Q1ZxekNvNzZtZXdRZU5QUDUxZzlaTw?oc=5",
-          "source": "今周刊",
-          "published": "2026-12-09T10:43:00+08:00",
-          "description": "009816重壓3大金控！群創、貿聯-KY獲利創高被踢，台塑本業虧26億仍入列...「不配息0050」動能換股藏什麼玄機？ 今周刊",
-          "event": "009816重壓3大金控！群創、貿聯-KY獲利創高被踢，台塑本業虧26億仍入列...「不配息0050」動能換股藏什麼玄機？ - 今周刊",
+          "title": "兩樁整併將撼動金控資產排名！玉山金進前五 「新國票」脫末座了？ - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjX1pFOXd6cmplQTQ2VHFlOFpzdHRZUjRwUU9sam9ybzhlUU9lZEtmQ0tnRm1CcEtkU09mUVlGblFyUndpZVF1X2JQLVVKVmRRLTdEV09tM3c4QdIBX0FVX3lxTFAyZHEtdGVGUU1aZEFNekFQaU1ZTng3VGppdk1LV2NJZ2U0eVdrQ1lKWlRmeEZhY01ZXzR6RWttdURzaUtiR3ZIVFlvS3dxNUN4a0JyakRFckVGRzdxTWo4?oc=5",
+          "source": "經濟日報",
+          "published": "2026-12-10T16:00:00+08:00",
+          "description": "兩樁整併將撼動金控資產排名！玉山金進前五 「新國票」脫末座了？ 經濟日報",
+          "event": "兩樁整併將撼動金控資產排名！玉山金進前五 「新國票」脫末座了？ - 經濟日報",
+          "view": "金融通常是防守與撐盤角色，電子股震盪時才更容易被資金短線關注。",
+          "topic_id": "finance",
+          "topic_name": "金融",
+          "source_grade": "B_主流財經",
+          "relevance_score": 4,
+          "positive_count": 0,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "金融"
+          ]
+        },
+        {
+          "title": "13家金控9月獲利 本周全揭露 市場關注展望與股利政策 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0M0lJYzU5ZUlkMm1tQTNVWFQ1UXJSOFV6VWpac3RjeGxmSnBOSHE0RUl1cEVieHdXVF9KOEh0WXZEcl9oWHg1ZHVIRkV4ZENJRC1wVEEyMHcyZ9IBX0FVX3lxTFBoTW5TLXBESnpRSzRXRG5jQ1BxWXRNbm9zcUVveTJ1RjJaNmo3eDVTV2FjbmZGc0VFdUoyc1pPWURrWUNsZGJTb1NOaThSLUo5VDV2cFVIeHhXaktYQkVV?oc=5",
+          "source": "經濟日報",
+          "published": "2026-12-10T16:00:00+08:00",
+          "description": "13家金控9月獲利 本周全揭露 市場關注展望與股利政策 經濟日報",
+          "event": "13家金控9月獲利 本周全揭露 市場關注展望與股利政策 - 經濟日報",
+          "view": "金融通常是防守與撐盤角色，電子股震盪時才更容易被資金短線關注。",
+          "topic_id": "finance",
+          "topic_name": "金融",
+          "source_grade": "B_主流財經",
+          "relevance_score": 1,
+          "positive_count": 0,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "金融"
+          ]
+        },
+        {
+          "title": "資金流向｜金融股跌幅小於大盤 投信逆勢買超三家金控逾3萬張 - 優分析 UAnalyze",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZRHhIMnN2S2xmbGNvMnJoY1BERkRqSm9fSHJSbm5iT3EtZFNqeUt6Z2toMDRfcU16SEZfci1lbGh0WVVxcGI0X2h3V1BUUF93RWU1Q01R?oc=5",
+          "source": "優分析 UAnalyze",
+          "published": "2026-12-11T17:14:07+08:00",
+          "description": "資金流向｜金融股跌幅小於大盤 投信逆勢買超三家金控逾3萬張 優分析 UAnalyze",
+          "event": "資金流向｜金融股跌幅小於大盤 投信逆勢買超三家金控逾3萬張 - 優分析 UAnalyze",
           "view": "金融通常是防守與撐盤角色，電子股震盪時才更容易被資金短線關注。",
           "topic_id": "finance",
           "topic_name": "金融",
           "source_grade": "C_參考",
-          "relevance_score": 2,
+          "relevance_score": 5,
           "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "金融"
+          ]
+        },
+        {
+          "title": "快新聞／黑色星期五來襲！台股崩跌2065點 創史上第6大跌點 - 民視財經網",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41VTZQenJpRkZLczVPSDZJSnhvd01mMzI2blJKdXJRT1owQXBhclM2YnFkblRFREVfRjVMTW5HZEtidGJaY3JVN0VKX2lpbGNzTjk2cEM2SktpTjlkdDZQd19lSHFXQQ?oc=5",
+          "source": "民視財經網",
+          "published": "2026-12-11T13:40:10+08:00",
+          "description": "快新聞／黑色星期五來襲！台股崩跌2065點 創史上第6大跌點 民視財經網",
+          "event": "快新聞／黑色星期五來襲！台股崩跌2065點 創史上第6大跌點 - 民視財經網",
+          "view": "金融通常是防守與撐盤角色，電子股震盪時才更容易被資金短線關注。",
+          "topic_id": "finance",
+          "topic_name": "金融",
+          "source_grade": "C_參考",
+          "relevance_score": 0,
+          "positive_count": 0,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [],
@@ -1164,12 +1266,32 @@ const REPORT = {
       "name": "生技",
       "description": "新藥、醫材、授權、臨床、藥證與資金輪動。",
       "core_stocks": [],
-      "heat_score": 45,
+      "heat_score": 38,
       "positive_count": 0,
       "negative_count": 0,
       "risk_flags": [],
-      "topic_view": "生技 有題材但不是最強主線，適合等資金輪動或出現明確營收／法說訊號。",
+      "topic_view": "生技 今日新聞熱度較低，除非個股有重大消息，否則先列為次要觀察。",
       "items": [
+        {
+          "title": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xaVdGTXFnVjloQjlvU2FQM2ZLRUYtVTRtS2FhajhuS09rZ3lmcXFYY3gzLXFOY21CVXRyd0h2ZENTMWlVUW53Z3pqYmp5LVk?oc=5",
+          "source": "鉅亨網",
+          "published": "2026-12-11T18:58:48+08:00",
+          "description": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元 鉅亨網",
+          "event": "晟德旗下寶濟藥業新藥授權復星醫藥 總授權金額達新台幣55億元 - 鉅亨網",
+          "view": "生技偏個股題材，需確認藥證、授權、臨床或營收事件是否有延續性。",
+          "topic_id": "biotech",
+          "topic_name": "生技",
+          "source_grade": "B_主流財經",
+          "relevance_score": 2,
+          "positive_count": 0,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [],
+          "matched_topics": [
+            "生技"
+          ]
+        },
         {
           "title": "【即時新聞】康霈*(6919)新藥報喜量破萬張，這「3檔生技概念股」大戶積極卡位！ - CMoney投資網誌",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXVmZ2N2M0tqa1JaUG85bFRyWV9jVVRQYUtFa01fX1ZZbE9ad0pWTmZVbFc4Nnk2LVU0R2kzeUtrQXhzVy10STllcjBHR29Ob3lZSlV3U3c0ZGRPNEk4Y3NWTzA2ZW5Pd29aZGJFZ3h4WjVJb2s4b3FPa05JOHpkejc4NEZYcmp5czhmbFRwSXI?oc=5",
@@ -1189,195 +1311,21 @@ const REPORT = {
           "matched_topics": [
             "生技"
           ]
-        },
-        {
-          "title": "【即時新聞】康霈*(6919)新藥報捷量爆萬張，這「4檔生技概念股」買氣接棒衝！ - CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM09rNTliRkJPMFhkRFV0ZXlPSVZFRDBHcFdxZjBLMTN0WGRLYnFURUJsREZLRlJ5bWVYUEVnM2JNWFV4c21tRTJEQXgyMkhGLWRHT0RRZHN0NTVkR3c0c0tObmc1bkN5dENfSGtCbFl3di0wN3VSZUFJQXNSaE5VbXd3bWlwZE5Sd2FlWXFFQ0k?oc=5",
-          "source": "CMoney投資網誌",
-          "published": "2026-12-09T11:35:53+08:00",
-          "description": "【即時新聞】康霈*(6919)新藥報捷量爆萬張，這「4檔生技概念股」買氣接棒衝！ CMoney投資網誌",
-          "event": "【即時新聞】康霈*(6919)新藥報捷量爆萬張，這「4檔生技概念股」買氣接棒衝！ - CMoney投資網誌",
-          "view": "生技偏個股題材，需確認藥證、授權、臨床或營收事件是否有延續性。",
-          "topic_id": "biotech",
-          "topic_name": "生技",
-          "source_grade": "C_參考",
-          "relevance_score": 3,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "生技"
-          ]
-        },
-        {
-          "title": "【10:21 即時新聞】康霈*(6919)股價走強，生技族群買盤延續 - CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnMwdTFfdGVaODhITFZ5eWgwSG14dUprdllWYXVzd2hPY1daRk10S2s5RHpaMmhBcV9vRkExX25wdW9aOTZlMW5GZW56dklsbUNsMXFZUGY2ODg1cUJtcXM2WlhtWGN1VktOZ25HTG5PWkhsQ2RZVlhpdS1oeE8zWHhBT3d4QmNVa1RoQkZR?oc=5",
-          "source": "CMoney投資網誌",
-          "published": "2026-12-09T10:22:06+08:00",
-          "description": "【10:21 即時新聞】康霈*(6919)股價走強，生技族群買盤延續 CMoney投資網誌",
-          "event": "【10:21 即時新聞】康霈*(6919)股價走強，生技族群買盤延續 - CMoney投資網誌",
-          "view": "生技偏個股題材，需確認藥證、授權、臨床或營收事件是否有延續性。",
-          "topic_id": "biotech",
-          "topic_name": "生技",
-          "source_grade": "C_參考",
-          "relevance_score": 2,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [],
-          "matched_topics": [
-            "生技"
-          ]
         }
       ]
     }
   ],
   "stock_impacts": [
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "type": "持有股",
-      "impact": "偏多",
-      "impact_score": 64,
-      "related_topics": [
-        "散熱",
-        "焦點大事"
-      ],
-      "risk_flags": [],
-      "watch_point": "看散熱法說、液冷需求與高檔是否爆量不漲。",
-      "articles": [
-        {
-          "title": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 - 聚財網",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VNlRlR0I0b00xTVlRcGV1OV9IbEVXN3djUnRyVE9NS3lLZmFweHJXOVY3a1AtMk44a2Y4aUwzWEpfLXZZQ01rclBJbmk?oc=5",
-          "source": "聚財網",
-          "published": "2026-12-09T03:12:38+08:00",
-          "description": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 聚財網",
-          "event": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 - 聚財網",
-          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。 關聯標的：3017 奇鋐、3324 雙鴻。",
-          "topic_id": "thermal",
-          "topic_name": "散熱",
-          "source_grade": "C_參考",
-          "relevance_score": 4,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [
-            "3017",
-            "3324"
-          ],
-          "matched_topics": [
-            "散熱"
-          ]
-        }
-      ]
-    },
-    {
-      "code": "3044",
-      "name": "健鼎",
-      "type": "持有股",
-      "impact": "偏多",
-      "impact_score": 64,
-      "related_topics": [
-        "PCB／CCL",
-        "焦點大事"
-      ],
-      "risk_flags": [],
-      "watch_point": "看 PCB／伺服器板是否補漲，以及量增是否能守住短均。",
-      "articles": [
-        {
-          "title": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMiuARBVV95cUxPajVBOWh3OUNFb1BkQlFEaXVhdHhGdnBVc3dBeE1BNEZsRGNpSzh0NHJaOXNMNFR4SVQ4V0t3d0RWTS1kVFN5NjcwSUtKUk1ka09XazdFQVV3UGNXX1oyR0ZkaUIwU2NRamxmSzBSQVlqWjB6QkttZzRkdUtadHVscWpBc1g2S1JlOUhZTmxhREZPNF9PUHF6VUZQNWZ4V0EwTHgtLW53QU80TDN1SFVSa0ItWU5YODNSMFB5QTdES2dQcDlIcnZKaHpqNTlnSjJtQXIxOGoxallhbmF6a2JEekRGbzFtWjlYcHkwYkRscEhwQlZHNGlHUUlVRWJ3a2VXVzhMcy0wWldjS3B0SmVTSE9DTjFtSVJFZ2VYenQwc3htemVmT1J0YlEyTUlwR0xMWjFaN2pvOFBUTlJPdHBTUzJ6bkszWl9hN05lenJkYldoLWotZnV2dFNHRGVsekdPbDNqbDNxZUZwZHhJRkVMSWZNLW9HTjQwMGF1OUpKN29qZHVESW9yT1Z1dWo1dWpZWnJBeW9WR2pQbVI3dVUxTnZSSDBldmNEam0yaS1BM3E5MVNFUFJDbE0xOVlhRzhzcFJvRkRhS1p2eDNER28yWF9YeG5Qcm4yR21UM1FEVzVULUtDeUR5cDd3RXVnTFJiRVI3NmdNY25OWG9PTG1Nc3Izdm1ZbWFGWUkyTnJYVEczRnVXYzZzeldqRUsweERSZFZzQm9qeHlzN0xOT3dDTGVzTWQ1OW9m?oc=5",
-          "source": "永豐金證券",
-          "published": "2026-12-09T16:32:31+08:00",
-          "description": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 永豐金證券",
-          "event": "PCB營收亮眼股價卻大洗牌！健鼎漲停、金像電拉回、欣興啟動庫藏股，後市如何解讀？｜股市話題 - 永豐金證券",
-          "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。 關聯標的：3044 健鼎。",
-          "topic_id": "pcb_ccl",
-          "topic_name": "PCB／CCL",
-          "source_grade": "C_參考",
-          "relevance_score": 16,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [
-            "3044"
-          ],
-          "matched_topics": [
-            "PCB／CCL"
-          ]
-        }
-      ]
-    },
-    {
-      "code": "3324",
-      "name": "雙鴻",
-      "type": "持有股",
-      "impact": "偏多",
-      "impact_score": 64,
-      "related_topics": [
-        "散熱",
-        "焦點大事"
-      ],
-      "risk_flags": [],
-      "watch_point": "看散熱族群是否同步，若奇鋐強而雙鴻弱，要注意族群分化。",
-      "articles": [
-        {
-          "title": "【12:54 即時新聞】雙鴻(3324)股價走強，AI液冷散熱營收創高成盤中焦點 - CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc2U4YnkzQm5jUjFyckZ1c3hZdXU2UmIwNFhFU0hac0VvNzBfWWI0MGNUei1Oa2dWVk9TZXFwbnFyYnV0Y3hPbjhlWVhIa1A4dVdjSjJEUDN4NEExQ1BhSmItcnpBX0JUWnRDYnpFdHg0VjR0Wm45NGd0LURHY0JQbFRFTmdWZzQwNmhBTGd3?oc=5",
-          "source": "CMoney投資網誌",
-          "published": "2026-12-09T12:54:20+08:00",
-          "description": "【12:54 即時新聞】雙鴻(3324)股價走強，AI液冷散熱營收創高成盤中焦點 CMoney投資網誌",
-          "event": "【12:54 即時新聞】雙鴻(3324)股價走強，AI液冷散熱營收創高成盤中焦點 - CMoney投資網誌",
-          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。 關聯標的：3324 雙鴻。",
-          "topic_id": "thermal",
-          "topic_name": "散熱",
-          "source_grade": "C_參考",
-          "relevance_score": 5,
-          "positive_count": 2,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [
-            "3324"
-          ],
-          "matched_topics": [
-            "散熱"
-          ]
-        },
-        {
-          "title": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 - 聚財網",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VNlRlR0I0b00xTVlRcGV1OV9IbEVXN3djUnRyVE9NS3lLZmFweHJXOVY3a1AtMk44a2Y4aUwzWEpfLXZZQ01rclBJbmk?oc=5",
-          "source": "聚財網",
-          "published": "2026-12-09T03:12:38+08:00",
-          "description": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 聚財網",
-          "event": "AI散熱股強勢反攻！奇鋐盤中飆漲逾8% 雙鴻液冷占比拚70%、建準同步走強 - 聚財網",
-          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。 關聯標的：3017 奇鋐、3324 雙鴻。",
-          "topic_id": "thermal",
-          "topic_name": "散熱",
-          "source_grade": "C_參考",
-          "relevance_score": 4,
-          "positive_count": 0,
-          "negative_count": 0,
-          "risk_flags": [],
-          "stocks": [
-            "3017",
-            "3324"
-          ],
-          "matched_topics": [
-            "散熱"
-          ]
-        }
-      ]
-    },
-    {
       "code": "2330",
       "name": "台積電",
       "type": "持有股",
-      "impact": "中性偏多",
-      "impact_score": 48,
+      "impact": "偏多",
+      "impact_score": 80,
       "related_topics": [
         "AI 半導體／先進封裝",
-        "焦點大事"
+        "焦點大事",
+        "電源／電力管理"
       ],
       "risk_flags": [],
       "watch_point": "先看台積電是否穩住指數與先進製程／封裝消息，若 ADR 或台幣偏弱，開盤承接更重要。",
@@ -1404,6 +1352,141 @@ const REPORT = {
           "matched_topics": [
             "AI 半導體／先進封裝"
           ]
+        },
+        {
+          "title": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQTTllbXExZzg2UnNodW9SS0FhampPU0VZN0YxQ2xvVzlPOENCckM4dUJtSzl2RkRRdzBjbGc1azQ5aHlCX3JTUnZfTm9TdGNXNnJJcVVFRmJzbWJfSGV4T0w2Y09Sd0dTRXhrdEw0OTRHcTc3RWN5TDhRRXBpS2Vjakt4ZnJ2dlk0WmtMZ2pQd0JWUjViX1BPYWRuM0N5dWY0VE0xREliVUNoSTZQUzZ4ZnZ4Q1JWQjVydHdVNEQwRGhkQ25WQWhEY3VLSjdHRW1KOF9aSFc4dWlVTEloMTYxUnhBSXRfRFlodHJPcFF6Ukk2YUNOS2JjOU5uWDY0RGFGVlV0NXhlVkxvT3RXVmRYU19YM0lheTJwSmZuVjNLcDBrQmJNRlVxbHZ1a2NUNTI3TVR1cXM1REhkUHE4cFNHcmFVRFRqY29LTWdoZGkzeDFhdHRaMC11dkU5aUtSeXhzenpWN0loeW02RFVRYXFVSVY5SGpUbk1RSDViemYwOHRESXNrZGFZQW5nTVZlMWdTeFBiejR1MWx2dHAydjQ0MnNNYzhRWmdQZzA4OS1BeExsSWhJWmwta2toOG9YMjhtX1o1MW81WVNxVHRGOFF2MnBGbkRua1RFLWlIRTdaVTh2UU1RaGhLakJZSllwRWRva2ZUaW5fSzQ4T3REZmdjejhHNnZpTGFzbU9XOGZ3X2ZPc0JKQXM2b3ZLYnRqMXVXQmFIbV9mU0tfbWMzcG1MdVpReGVwOERzWkxHZkdtRTdVZ1ZETTRjd09YNEVSMVhVVThqLVpiRU1oOHltVExPaE0yU0lyWlFUUjQyeUxGdnp1eTFzTkdVc2tpOTBhZnpCZTR5QlNxcw?oc=5",
+          "source": "永豐金證券",
+          "published": "2026-12-11T10:38:37+08:00",
+          "description": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 永豐金證券",
+          "event": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
+          "view": "AI 資料中心用電需求上升，電源與電力管理偏中長線，但仍需看法人承接。 關聯標的：2330 台積電。",
+          "topic_id": "power",
+          "topic_name": "電源／電力管理",
+          "source_grade": "C_參考",
+          "relevance_score": 2,
+          "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "2330"
+          ],
+          "matched_topics": [
+            "電源／電力管理"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3044",
+      "name": "健鼎",
+      "type": "持有股",
+      "impact": "偏多",
+      "impact_score": 72,
+      "related_topics": [
+        "PCB／CCL",
+        "焦點大事"
+      ],
+      "risk_flags": [],
+      "watch_point": "看 PCB／伺服器板是否補漲，以及量增是否能守住短均。",
+      "articles": [
+        {
+          "title": "台光電、台燿、聯茂、欣興、景碩、南電、臻鼎、健鼎、華通、金居…PCB跌停免驚！11月營收超優法人一口氣全評- 上市櫃 - 旺得富理財網",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jZ1ZiVWNOaGlUVGQ1MHZGM3lxZWtpcERvaWJxZDF0ai1hTFpVX1NxSGxvY3NVLWNxcXZQbnRoUS1CRlBJX1ZrRlYyZHJzZUthMG9uVndqT1pnQlU3V3kyZzVFOTFRU3pTc3c?oc=5",
+          "source": "旺得富理財網",
+          "published": "2026-12-11T10:49:52+08:00",
+          "description": "台光電、台燿、聯茂、欣興、景碩、南電、臻鼎、健鼎、華通、金居…PCB跌停免驚！11月營收超優法人一口氣全評- 上市櫃 旺得富理財網",
+          "event": "台光電、台燿、聯茂、欣興、景碩、南電、臻鼎、健鼎、華通、金居…PCB跌停免驚！11月營收超優法人一口氣全評- 上市櫃 - 旺得富理財網",
+          "view": "PCB／CCL 仍是 AI 伺服器升級主線，觀察高階材料與伺服器板是否有量價同步。 關聯標的：3044 健鼎。",
+          "topic_id": "pcb_ccl",
+          "topic_name": "PCB／CCL",
+          "source_grade": "C_參考",
+          "relevance_score": 14,
+          "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "3044"
+          ],
+          "matched_topics": [
+            "PCB／CCL"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "type": "持有股",
+      "impact": "中性偏多",
+      "impact_score": 56,
+      "related_topics": [
+        "散熱",
+        "焦點大事"
+      ],
+      "risk_flags": [],
+      "watch_point": "看散熱法說、液冷需求與高檔是否爆量不漲。",
+      "articles": [
+        {
+          "title": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 - 旺得富理財網",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBab1lWUm00WHIxTHVpS1pySkMxb2k5TUR4d3ZvTHVsTERhN0RjcmVBQjJXanZKc1lNTFdtLU0tcG96eGlQbkpEWlJmNVZ4VDdMVC1ZU1NQR1VON0J3ZmdZclJBWk5kdGhXcVE?oc=5",
+          "source": "旺得富理財網",
+          "published": "2026-12-11T12:30:48+08:00",
+          "description": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 旺得富理財網",
+          "event": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 - 旺得富理財網",
+          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。 關聯標的：3017 奇鋐、3324 雙鴻。",
+          "topic_id": "thermal",
+          "topic_name": "散熱",
+          "source_grade": "C_參考",
+          "relevance_score": 3,
+          "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "3017",
+            "3324"
+          ],
+          "matched_topics": [
+            "散熱"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3324",
+      "name": "雙鴻",
+      "type": "持有股",
+      "impact": "中性偏多",
+      "impact_score": 56,
+      "related_topics": [
+        "散熱",
+        "焦點大事"
+      ],
+      "risk_flags": [],
+      "watch_point": "看散熱族群是否同步，若奇鋐強而雙鴻弱，要注意族群分化。",
+      "articles": [
+        {
+          "title": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 - 旺得富理財網",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBab1lWUm00WHIxTHVpS1pySkMxb2k5TUR4d3ZvTHVsTERhN0RjcmVBQjJXanZKc1lNTFdtLU0tcG96eGlQbkpEWlJmNVZ4VDdMVC1ZU1NQR1VON0J3ZmdZclJBWk5kdGhXcVE?oc=5",
+          "source": "旺得富理財網",
+          "published": "2026-12-11T12:30:48+08:00",
+          "description": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 旺得富理財網",
+          "event": "川湖、奇鋐、雙鴻、富世達全摔跌停！7檔AI零組件全數跑輸大盤法人揭3大營運隱憂、仍喊買5檔 - 上市櫃 - 旺得富理財網",
+          "view": "散熱仍看 AI 伺服器功耗升級，但短線要防法說利多出盡或開高爆量不漲。 關聯標的：3017 奇鋐、3324 雙鴻。",
+          "topic_id": "thermal",
+          "topic_name": "散熱",
+          "source_grade": "C_參考",
+          "relevance_score": 3,
+          "positive_count": 1,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "3017",
+            "3324"
+          ],
+          "matched_topics": [
+            "散熱"
+          ]
         }
       ]
     },
@@ -1412,14 +1495,37 @@ const REPORT = {
       "name": "台達電",
       "type": "持有股",
       "impact": "中性偏多",
-      "impact_score": 40,
+      "impact_score": 48,
       "related_topics": [
         "焦點大事",
         "電源／電力管理"
       ],
       "risk_flags": [],
       "watch_point": "看 AI 資料中心、電源與 BBU 題材是否延續，以及外資是否續買。",
-      "articles": []
+      "articles": [
+        {
+          "title": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RZEhmRkZjVFU0NW9XODV0RGltQ3FFWGhKX0UxRF9rTzVNQjB2SVNOV3VQVjlMNkdtejRlS3YzVTJwbVdPNGRxRHdNVS1jQQ?oc=5",
+          "source": "TVBS新聞",
+          "published": "2026-12-11T17:00:00+08:00",
+          "description": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 TVBS新聞",
+          "event": "AI機櫃用電需求攀升 帶動台達電、光寶科、康舒11月營收走強 - TVBS新聞",
+          "view": "AI 資料中心用電需求上升，電源與電力管理偏中長線，但仍需看法人承接。 關聯標的：2308 台達電。",
+          "topic_id": "power",
+          "topic_name": "電源／電力管理",
+          "source_grade": "C_參考",
+          "relevance_score": 7,
+          "positive_count": 0,
+          "negative_count": 0,
+          "risk_flags": [],
+          "stocks": [
+            "2308"
+          ],
+          "matched_topics": [
+            "電源／電力管理"
+          ]
+        }
+      ]
     },
     {
       "code": "2327",
@@ -1434,18 +1540,18 @@ const REPORT = {
       "watch_point": "看被動元件是否有漲價、AI 伺服器或車用需求回溫消息。",
       "articles": [
         {
-          "title": "MLCC漲不停難救股價！被動元件綠光罩頂、國巨領軍4連跌 禾伸堂、華新科攜23檔同步收黑 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQUXlJUVR6Q0NZRklzLVk3TFFYdU9ZRWZPUjlCVlNScTEteFN1SGJJWEhiZ1BNRTV1R1RWeTJTOU15b3VuT0FrbkM2LXZSU1RDM1diMmR0MDBXS2FUa08xOFJFNXBBY2F6NTBWekVvOGxxY0QwdjkzUWZVM2c2c3ktdkxzWTdzRmllYmEzekpEOWdpSkRSZGFXdUdMUlctYjA4MU5LdzRtRllycnp3ODZrXzc0dG5VYWsyREdSR0lmbnhXSEtnZ0plX3h4cHczb1B4bzZRZ0tsZFdta0NQQ3F4Qm5VUDhXckxqdW9Ldk1hTFVBM1h1TnNHTElIVUZLbkp0OHZLcExZRnRCLURJNkJIb2NuVTFQV0UwcjNTTEwwMlp4ZVhFQzJUU1VVTDIxMkpZb05jMUhkM2ltM1pGc1VoTWpETzJaVHVRdVN4ZEVyX056dHBXcDc2MTUzT2JqYWNzdnQwcThNS0dfd282UDZBR1hEYWVkNjB4Q1MyNzZtOVl5VU9sMDZ0UGg5Qk5EM3lKemduR2xfS0NxeWdsd2hJZEsza2NiMW4tb0hzVjYtWlVwcTZRVmpPZkx0UmR4MXFEbWdHeUs2eHdTbzJHMmJuOTIxY0JjSUs2Y3p6YkQ3Mk4xRFY4M1hWMzdyY0YwZlJoSDVGdUx3?oc=5",
-          "source": "Yahoo股市",
-          "published": "2026-12-09T20:30:00+08:00",
-          "description": "MLCC漲不停難救股價！被動元件綠光罩頂、國巨領軍4連跌 禾伸堂、華新科攜23檔同步收黑 Yahoo股市",
-          "event": "MLCC漲不停難救股價！被動元件綠光罩頂、國巨領軍4連跌 禾伸堂、華新科攜23檔同步收黑 - Yahoo股市",
+          "title": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KaEpYUkptNDNlSTlpTmFBbkJ4NzUwZEQ2ZlN1VzlmMVRXU2xKTEdfUlhrU18td2QtQmd5UGs4d3lERy1rMGt6N3NBbFpCUC1BXzQ2NzZzUVp6UdIBX0FVX3lxTE5DWnRjNklTU2V4OUtCX1gxTmQ1QWl2MmJJeENtQV9LQ2Y1eU5Pbm9lWXlYb2FYX2tjSlVPdFU0VU9ycWZqY0JxaHY1cTViZUVrdmJsbDNvSlhiV3dXb2Mw?oc=5",
+          "source": "經濟日報",
+          "published": "2026-12-10T11:00:00+08:00",
+          "description": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 經濟日報",
+          "event": "MLCC 漲價潮擴大！國巨、華新科受惠轉單效應 法人看旺 - 經濟日報",
           "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。 關聯標的：2327 國巨。",
           "topic_id": "passive",
           "topic_name": "被動元件",
-          "source_grade": "C_參考",
-          "relevance_score": 10,
-          "positive_count": 0,
+          "source_grade": "B_主流財經",
+          "relevance_score": 16,
+          "positive_count": 2,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [
@@ -1456,18 +1562,18 @@ const REPORT = {
           ]
         },
         {
-          "title": "山頂全冤魂！國巨營收180億再創新高…3大投顧齊喊買「目標價最高812元」 散戶卻怕爆：12月股東發聖誕樹- 上市櫃 - 旺得富理財網",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xWm0wQ0taSjQ0cTRET01LN1I0enFOclctdl9xSnROelFzV0d4bjNOcklvUE1oTldWRm5fMjZFY29vN0ZOZG9iMFNHckQwX29mcHplQjM2OFZPQ3hncHluckMxVHpjM3ZPZFE?oc=5",
-          "source": "旺得富理財網",
-          "published": "2026-12-09T11:16:26+08:00",
-          "description": "山頂全冤魂！國巨營收180億再創新高…3大投顧齊喊買「目標價最高812元」 散戶卻怕爆：12月股東發聖誕樹- 上市櫃 旺得富理財網",
-          "event": "山頂全冤魂！國巨營收180億再創新高…3大投顧齊喊買「目標價最高812元」 散戶卻怕爆：12月股東發聖誕樹- 上市櫃 - 旺得富理財網",
+          "title": "被動元件全軍覆沒！國巨、華新科、禾伸堂全亮綠燈「這檔」營收雙增也救不了、同鈺邦等11檔重摔逾9% - FTNN 新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NHlOUHNWWmlnU2VoMVJBZndrTGxUczhoZnlVWGhYYmVNVG1xdzFDSmtLbkV0WU9RMWFteXppaV9iSWx0RWJ5bnhWVQ?oc=5",
+          "source": "FTNN 新聞網",
+          "published": "2026-12-11T10:25:00+08:00",
+          "description": "被動元件全軍覆沒！國巨、華新科、禾伸堂全亮綠燈「這檔」營收雙增也救不了、同鈺邦等11檔重摔逾9% FTNN 新聞網",
+          "event": "被動元件全軍覆沒！國巨、華新科、禾伸堂全亮綠燈「這檔」營收雙增也救不了、同鈺邦等11檔重摔逾9% - FTNN 新聞網",
           "view": "被動元件要看 MLCC、電阻、電感報價與 AI／車用需求是否同步改善。 關聯標的：2327 國巨。",
           "topic_id": "passive",
           "topic_name": "被動元件",
           "source_grade": "C_參考",
-          "relevance_score": 3,
-          "positive_count": 1,
+          "relevance_score": 7,
+          "positive_count": 0,
           "negative_count": 0,
           "risk_flags": [],
           "stocks": [
@@ -1484,7 +1590,7 @@ const REPORT = {
       "name": "臻鼎-KY",
       "type": "關注股",
       "impact": "中性偏多",
-      "impact_score": 40,
+      "impact_score": 48,
       "related_topics": [
         "PCB／CCL"
       ],
@@ -1496,8 +1602,8 @@ const REPORT = {
       "code": "7769",
       "name": "鴻勁",
       "type": "關注股",
-      "impact": "中性",
-      "impact_score": 24,
+      "impact": "中性偏多",
+      "impact_score": 32,
       "related_topics": [
         "AI 半導體／先進封裝"
       ],
@@ -1509,8 +1615,8 @@ const REPORT = {
       "code": "2360",
       "name": "致茂",
       "type": "關注股",
-      "impact": "中性",
-      "impact_score": 24,
+      "impact": "中性偏多",
+      "impact_score": 32,
       "related_topics": [
         "AI 半導體／先進封裝"
       ],
@@ -1522,8 +1628,8 @@ const REPORT = {
       "code": "5347",
       "name": "世界",
       "type": "關注股",
-      "impact": "中性",
-      "impact_score": 24,
+      "impact": "中性偏多",
+      "impact_score": 32,
       "related_topics": [
         "AI 半導體／先進封裝"
       ],
